@@ -22,7 +22,65 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 20 Nov 2026 21:59:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:00:21 +0000</lastBuildDate>
+    <item>
+      <title>Monoliths vs microservices · plus: ChatGPT Space for Plus</title>
+      <description>ChatGPT Space, OpenAI's home for shared, self-updating pages and slide decks, reaches Plus subscribers worldwide; Anthropic launches Claude Ship, agents that review, fix and approve code changes; and Claude artifacts can now be installed as desktop apps. Plus a one-week-later check on GPT-6.2 Astra. The lesson covers monoliths versus microservices: why the industry split its software into hundreds of small services, what that cost, and why many teams are moving back.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Getting started with Space in ChatGPT — OpenAI
+• ChatGPT Space: sharing, data and controls — OpenAI
+• Creating and collaborating on slides in ChatGPT — OpenAI
+• Introducing Claude Ship — Anthropic
+• Claude Ship product page — Anthropic
+• Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes — TechCrunch
+• Anthropic launches new Claude Ship feature for builders — 9to5Mac
+• Claude release notes — Anthropic
+• Install an artifact as an app — Anthropic
+• GPT-6.2 Astra review: why early testers are disappointed — MindStudio
+• Microservices: a definition of this new architectural term — James Lewis and Martin Fowler
+• MonolithFirst — Martin Fowler
+• Microservice Premium — Martin Fowler
+• Conway's Law — Martin Fowler
+• Fallacies of distributed computing — Wikipedia
+• Completing the Netflix cloud migration — Netflix
+• Goodbye Microservices: From 100s of problem children to 1 superstar — Segment
+• Return of the monolith: Amazon dumps microservices for video monitoring — The New Stack
+• 6 lessons from the Amazon Prime Video serverless vs. monolith flap — Network World
+• Deconstructing the Monolith: Designing Software that Maximizes Developer Productivity — Shopify Engineering
+• Shopify's monolith: follow-up post — Shopify Engineering</description>
+      <itunes:summary>ChatGPT Space, OpenAI's home for shared, self-updating pages and slide decks, reaches Plus subscribers worldwide; Anthropic launches Claude Ship, agents that review, fix and approve code changes; and Claude artifacts can now be installed as desktop apps. Plus a one-week-later check on GPT-6.2 Astra. The lesson covers monoliths versus microservices: why the industry split its software into hundreds of small services, what that cost, and why many teams are moving back.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Getting started with Space in ChatGPT — OpenAI
+• ChatGPT Space: sharing, data and controls — OpenAI
+• Creating and collaborating on slides in ChatGPT — OpenAI
+• Introducing Claude Ship — Anthropic
+• Claude Ship product page — Anthropic
+• Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes — TechCrunch
+• Anthropic launches new Claude Ship feature for builders — 9to5Mac
+• Claude release notes — Anthropic
+• Install an artifact as an app — Anthropic
+• GPT-6.2 Astra review: why early testers are disappointed — MindStudio
+• Microservices: a definition of this new architectural term — James Lewis and Martin Fowler
+• MonolithFirst — Martin Fowler
+• Microservice Premium — Martin Fowler
+• Conway's Law — Martin Fowler
+• Fallacies of distributed computing — Wikipedia
+• Completing the Netflix cloud migration — Netflix
+• Goodbye Microservices: From 100s of problem children to 1 superstar — Segment
+• Return of the monolith: Amazon dumps microservices for video monitoring — The New Stack
+• 6 lessons from the Amazon Prime Video serverless vs. monolith flap — Network World
+• Deconstructing the Monolith: Designing Software that Maximizes Developer Productivity — Shopify Engineering
+• Shopify's monolith: follow-up post — Shopify Engineering</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-11-28-125007.mp3" length="10999614" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-11-28-125007.mp3#10999614</guid>
+      <pubDate>Sat, 28 Nov 2026 18:00:21 +0000</pubDate>
+      <itunes:duration>14:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Containers and Kubernetes, demystified · plus: Gemini computer use on Mac</title>
       <description>Gemini's Mac app can now operate your desktop apps in a background window, for Google AI Plus, Pro and Ultra subscribers in the US, and ChatGPT's dictation now transcribes live with no ten-minute cap. The lesson explains what containers really are, how Docker made an old Linux trick usable, and why Kubernetes exists, with a recall question on testing.
