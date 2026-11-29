@@ -22,7 +22,45 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 28 Nov 2026 18:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:58:37 +0000</lastBuildDate>
+    <item>
+      <title>Security basics every non-engineer should know</title>
+      <description>A quiet holiday weekend for AI product news, so today is all lesson. Nora covers the security ideas that explain most real breaches: authentication versus authorization, what encryption at rest and in transit does and doesn't protect, the OWASP Top Ten, and supply-chain attacks from SolarWinds to the xz backdoor, plus what Verizon's 2026 breach report says about why most breaches are boring.
+
+In this episode:
+• Vulnerability exploitation top breach entry point, 2026 industry-wide DBIR finds — Verizon
+• 2026 Data Breach Investigations Report — Verizon
+• OWASP Top 10:2025 Introduction — OWASP Foundation
+• OWASP Top 10: Broken access control still tops app security list — The Register
+• Data Protection: Actions Taken by Equifax and Federal Agencies in Response to the 2017 Breach (GAO-18-559) — U.S. Government Accountability Office
+• The Equifax Data Breach (Majority Staff Report) — U.S. House Committee on Oversight and Government Reform
+• XZ Utils backdoor — Wikipedia
+• backdoor in upstream xz/liblzma leading to ssh server compromise — oss-security (Andres Freund)
+• Colonial Pipeline ransomware attack — Wikipedia
+• Hackers breached Colonial Pipeline using compromised password — Bloomberg
+• Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations (AA20-352A) — CISA
+• BOD 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities — CISA</description>
+      <itunes:summary>A quiet holiday weekend for AI product news, so today is all lesson. Nora covers the security ideas that explain most real breaches: authentication versus authorization, what encryption at rest and in transit does and doesn't protect, the OWASP Top Ten, and supply-chain attacks from SolarWinds to the xz backdoor, plus what Verizon's 2026 breach report says about why most breaches are boring.
+
+In this episode:
+• Vulnerability exploitation top breach entry point, 2026 industry-wide DBIR finds — Verizon
+• 2026 Data Breach Investigations Report — Verizon
+• OWASP Top 10:2025 Introduction — OWASP Foundation
+• OWASP Top 10: Broken access control still tops app security list — The Register
+• Data Protection: Actions Taken by Equifax and Federal Agencies in Response to the 2017 Breach (GAO-18-559) — U.S. Government Accountability Office
+• The Equifax Data Breach (Majority Staff Report) — U.S. House Committee on Oversight and Government Reform
+• XZ Utils backdoor — Wikipedia
+• backdoor in upstream xz/liblzma leading to ssh server compromise — oss-security (Andres Freund)
+• Colonial Pipeline ransomware attack — Wikipedia
+• Hackers breached Colonial Pipeline using compromised password — Bloomberg
+• Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations (AA20-352A) — CISA
+• BOD 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities — CISA</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-11-29-044708.mp3" length="6967132" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-11-29-044708.mp3#6967132</guid>
+      <pubDate>Sun, 29 Nov 2026 11:58:37 +0000</pubDate>
+      <itunes:duration>9:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monoliths vs microservices · plus: ChatGPT Space for Plus</title>
       <description>ChatGPT Space, OpenAI's home for shared, self-updating pages and slide decks, reaches Plus subscribers worldwide; Anthropic launches Claude Ship, agents that review, fix and approve code changes; and Claude artifacts can now be installed as desktop apps. Plus a one-week-later check on GPT-6.2 Astra. The lesson covers monoliths versus microservices: why the industry split its software into hundreds of small services, what that cost, and why many teams are moving back.
