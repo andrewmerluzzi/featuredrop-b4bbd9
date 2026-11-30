@@ -22,7 +22,39 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 29 Nov 2026 11:58:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:33:37 +0000</lastBuildDate>
+    <item>
+      <title>Machine learning in one lesson: learning from examples instead of rules</title>
+      <description>The Thanksgiving weekend brought no AI feature news worth your time, so today is all lesson, opening a new unit on how large language models actually work. Nora explains machine learning from the ground up: training data, parameters, loss and gradient descent, why overfitting is the central danger, and why the real shift is from writing rules to curating data, with stops at Arthur Samuel's checkers program, the Postal Service's zip codes, AlexNet and a pneumonia model that learned the wrong lesson.
+
+In this episode:
+• Some Studies in Machine Learning Using the Game of Checkers — IBM Journal of Research and Development (Arthur Samuel, 1959)
+• Arthur Lee Samuel — IEEE Computer Society
+• Backpropagation Applied to Handwritten Zip Code Recognition — Neural Computation (LeCun et al., 1989)
+• ImageNet Classification with Deep Convolutional Neural Networks — Communications of the ACM (Krizhevsky, Sutskever, Hinton)
+• Intelligible Models for HealthCare: Predicting Pneumonia Risk and Hospital 30-day Readmission — KDD 2015 (Caruana et al.)
+• The Bitter Lesson — Rich Sutton
+• Claude release notes — Anthropic
+• Gemini Apps release updates and improvements — Google
+• Google Workspace Updates: November 2026 — Google</description>
+      <itunes:summary>The Thanksgiving weekend brought no AI feature news worth your time, so today is all lesson, opening a new unit on how large language models actually work. Nora explains machine learning from the ground up: training data, parameters, loss and gradient descent, why overfitting is the central danger, and why the real shift is from writing rules to curating data, with stops at Arthur Samuel's checkers program, the Postal Service's zip codes, AlexNet and a pneumonia model that learned the wrong lesson.
+
+In this episode:
+• Some Studies in Machine Learning Using the Game of Checkers — IBM Journal of Research and Development (Arthur Samuel, 1959)
+• Arthur Lee Samuel — IEEE Computer Society
+• Backpropagation Applied to Handwritten Zip Code Recognition — Neural Computation (LeCun et al., 1989)
+• ImageNet Classification with Deep Convolutional Neural Networks — Communications of the ACM (Krizhevsky, Sutskever, Hinton)
+• Intelligible Models for HealthCare: Predicting Pneumonia Risk and Hospital 30-day Readmission — KDD 2015 (Caruana et al.)
+• The Bitter Lesson — Rich Sutton
+• Claude release notes — Anthropic
+• Gemini Apps release updates and improvements — Google
+• Google Workspace Updates: November 2026 — Google</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-11-30-082754.mp3" length="6551810" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-11-30-082754.mp3#6551810</guid>
+      <pubDate>Mon, 30 Nov 2026 13:33:36 +0000</pubDate>
+      <itunes:duration>8:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Security basics every non-engineer should know</title>
       <description>A quiet holiday weekend for AI product news, so today is all lesson. Nora covers the security ideas that explain most real breaches: authentication versus authorization, what encryption at rest and in transit does and doesn't protect, the OWASP Top Ten, and supply-chain attacks from SolarWinds to the xz backdoor, plus what Verizon's 2026 breach report says about why most breaches are boring.
