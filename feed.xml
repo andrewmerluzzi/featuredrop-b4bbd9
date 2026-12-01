@@ -22,7 +22,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 30 Nov 2026 13:33:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:45:13 +0000</lastBuildDate>
+    <item>
+      <title>Tokens and embeddings: how text becomes numbers · plus: Claude Projects reaches Team and Enterprise</title>
+      <description>Anthropic's redesigned Claude Projects, where one conversation hands work out to parallel threads that keep running in the cloud, expands from Pro and Max to Team and Enterprise plans, and ChatGPT adds live event search in the US. Then the lesson: how language models chop text into tokens, why that made them miscount letters and makes some languages cost more, and how embeddings turn meaning into geometry.
+
+In this episode:
+• Claude release notes — Anthropic
+• Turn on the new version of projects for your Team or Enterprise organization — Anthropic
+• What are projects? — Anthropic
+• Claude Projects (Claude Code docs) — Anthropic
+• Projects redesigned: from folder to conversation — Anthropic
+• Claude Projects Rebuilt: From File Folders to Coordinated Agent Sessions — DEV Community
+• Anthropic Expands Claude Projects Beta to Team and Enterprise Plans — Unite.AI
+• ChatGPT release notes — OpenAI
+• What are tokens and how to count them — OpenAI
+• Neural Machine Translation of Rare Words with Subword Units (Sennrich, Haddow, Birch, 2016) — ACL / arXiv
+• Language Model Tokenizers Introduce Unfairness Between Languages (Petrov et al., NeurIPS 2023) — NeurIPS / arXiv
+• Efficient Estimation of Word Representations in Vector Space (Mikolov et al., 2013) — arXiv
+• Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings (Bolukbasi et al., 2016) — NeurIPS / arXiv
+• SolidGoldMagikarp (plus, prompt generation) — LessWrong (Rumbelow and Watkins)</description>
+      <itunes:summary>Anthropic's redesigned Claude Projects, where one conversation hands work out to parallel threads that keep running in the cloud, expands from Pro and Max to Team and Enterprise plans, and ChatGPT adds live event search in the US. Then the lesson: how language models chop text into tokens, why that made them miscount letters and makes some languages cost more, and how embeddings turn meaning into geometry.
+
+In this episode:
+• Claude release notes — Anthropic
+• Turn on the new version of projects for your Team or Enterprise organization — Anthropic
+• What are projects? — Anthropic
+• Claude Projects (Claude Code docs) — Anthropic
+• Projects redesigned: from folder to conversation — Anthropic
+• Claude Projects Rebuilt: From File Folders to Coordinated Agent Sessions — DEV Community
+• Anthropic Expands Claude Projects Beta to Team and Enterprise Plans — Unite.AI
+• ChatGPT release notes — OpenAI
+• What are tokens and how to count them — OpenAI
+• Neural Machine Translation of Rare Words with Subword Units (Sennrich, Haddow, Birch, 2016) — ACL / arXiv
+• Language Model Tokenizers Introduce Unfairness Between Languages (Petrov et al., NeurIPS 2023) — NeurIPS / arXiv
+• Efficient Estimation of Word Representations in Vector Space (Mikolov et al., 2013) — arXiv
+• Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings (Bolukbasi et al., 2016) — NeurIPS / arXiv
+• SolidGoldMagikarp (plus, prompt generation) — LessWrong (Rumbelow and Watkins)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-01-063831.mp3" length="7970601" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-01-063831.mp3#7970601</guid>
+      <pubDate>Tue, 01 Dec 2026 11:45:12 +0000</pubDate>
+      <itunes:duration>10:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Machine learning in one lesson: learning from examples instead of rules</title>
       <description>The Thanksgiving weekend brought no AI feature news worth your time, so today is all lesson, opening a new unit on how large language models actually work. Nora explains machine learning from the ground up: training data, parameters, loss and gradient descent, why overfitting is the central danger, and why the real shift is from writing rules to curating data, with stops at Arthur Samuel's checkers program, the Postal Service's zip codes, AlexNet and a pneumonia model that learned the wrong lesson.
