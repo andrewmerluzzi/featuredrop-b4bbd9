@@ -22,7 +22,39 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 01 Dec 2026 11:45:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:25:26 +0000</lastBuildDate>
+    <item>
+      <title>The transformer and attention, without the math · plus: Claude on Apple Watch</title>
+      <description>Anthropic ships a Claude app for Apple Watch, voice-only and on every plan including free, plus quick notes on ChatGPT's movie showtimes search and Amazon's open-weights Ergo model. Then the lesson: the twenty seventeen paper Attention Is All You Need, what attention actually does, why it ran so well on GPUs, and how predicting the next token turned into chatbots.
+
+In this episode:
+• Claude release notes — Anthropic
+• Use Claude for Apple Watch — Anthropic
+• You can now use Claude by talking to your Apple Watch — TechCrunch
+• ChatGPT release notes — OpenAI
+• Amazon Ergo — Amazon
+• Attention Is All You Need (Vaswani et al., 2017) — NeurIPS / arXiv
+• Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau, Cho, Bengio, 2014) — ICLR / arXiv
+• Improving Language Understanding by Generative Pre-Training (Radford et al., 2018) — OpenAI
+• Transformer Explainer — Georgia Tech Polo Club of Data Science</description>
+      <itunes:summary>Anthropic ships a Claude app for Apple Watch, voice-only and on every plan including free, plus quick notes on ChatGPT's movie showtimes search and Amazon's open-weights Ergo model. Then the lesson: the twenty seventeen paper Attention Is All You Need, what attention actually does, why it ran so well on GPUs, and how predicting the next token turned into chatbots.
+
+In this episode:
+• Claude release notes — Anthropic
+• Use Claude for Apple Watch — Anthropic
+• You can now use Claude by talking to your Apple Watch — TechCrunch
+• ChatGPT release notes — OpenAI
+• Amazon Ergo — Amazon
+• Attention Is All You Need (Vaswani et al., 2017) — NeurIPS / arXiv
+• Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau, Cho, Bengio, 2014) — ICLR / arXiv
+• Improving Language Understanding by Generative Pre-Training (Radford et al., 2018) — OpenAI
+• Transformer Explainer — Georgia Tech Polo Club of Data Science</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-02-001629.mp3" length="7731089" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-02-001629.mp3#7731089</guid>
+      <pubDate>Wed, 02 Dec 2026 05:25:25 +0000</pubDate>
+      <itunes:duration>10:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tokens and embeddings: how text becomes numbers · plus: Claude Projects reaches Team and Enterprise</title>
       <description>Anthropic's redesigned Claude Projects, where one conversation hands work out to parallel threads that keep running in the cloud, expands from Pro and Max to Team and Enterprise plans, and ChatGPT adds live event search in the US. Then the lesson: how language models chop text into tokens, why that made them miscount letters and makes some languages cost more, and how embeddings turn meaning into geometry.
