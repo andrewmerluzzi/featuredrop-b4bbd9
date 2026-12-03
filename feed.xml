@@ -22,7 +22,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 02 Dec 2026 05:25:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:06:57 +0000</lastBuildDate>
+    <item>
+      <title>Pretraining vs post-training: how a text predictor becomes an assistant · plus: ChatGPT dots come to Plus</title>
+      <description>OpenAI's always-on dot agents drop from Pro to the twenty-dollar Plus plan, and Google's Gemini 4 Live makes voice chat and live translation faster. Then the lesson: how a raw next-word predictor gets turned into a helpful assistant through supervised fine-tuning, reinforcement learning from human feedback and Constitutional AI, and why a model's personality and refusals come from that second stage.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability — 9to5Mac
+• OpenAI rolls out Dots agent to ChatGPT Plus — TechCrunch
+• OpenAI Dots Review: Is ChatGPT Dots Worth It? — AI Profit Boardroom
+• ChatGPT Dots Review (2026) — Preuve AI
+• Gemini 4 Live and Gemini 4 Live Translate — Google
+• Google launches Gemini 4 Live and Gemini 4 Live Translate — App Developer Magazine
+• Google Rolls Out Free Gemini Tasks in 190 Countries — Android Headlines
+• Deep reinforcement learning from human preferences (Christiano et al., 2017) — arXiv
+• Training language models to follow instructions with human feedback (Ouyang et al., 2022) — arXiv / OpenAI
+• Aligning language models to follow instructions — OpenAI
+• Constitutional AI: Harmlessness from AI Feedback (Bai et al., 2022) — arXiv / Anthropic
+• LIMA: Less Is More for Alignment (Zhou et al., 2023) — arXiv / Meta
+• DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning — arXiv / DeepSeek</description>
+      <itunes:summary>OpenAI's always-on dot agents drop from Pro to the twenty-dollar Plus plan, and Google's Gemini 4 Live makes voice chat and live translation faster. Then the lesson: how a raw next-word predictor gets turned into a helpful assistant through supervised fine-tuning, reinforcement learning from human feedback and Constitutional AI, and why a model's personality and refusals come from that second stage.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability — 9to5Mac
+• OpenAI rolls out Dots agent to ChatGPT Plus — TechCrunch
+• OpenAI Dots Review: Is ChatGPT Dots Worth It? — AI Profit Boardroom
+• ChatGPT Dots Review (2026) — Preuve AI
+• Gemini 4 Live and Gemini 4 Live Translate — Google
+• Google launches Gemini 4 Live and Gemini 4 Live Translate — App Developer Magazine
+• Google Rolls Out Free Gemini Tasks in 190 Countries — Android Headlines
+• Deep reinforcement learning from human preferences (Christiano et al., 2017) — arXiv
+• Training language models to follow instructions with human feedback (Ouyang et al., 2022) — arXiv / OpenAI
+• Aligning language models to follow instructions — OpenAI
+• Constitutional AI: Harmlessness from AI Feedback (Bai et al., 2022) — arXiv / Anthropic
+• LIMA: Less Is More for Alignment (Zhou et al., 2023) — arXiv / Meta
+• DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning — arXiv / DeepSeek</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-03-000010.mp3" length="9006310" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-03-000010.mp3#9006310</guid>
+      <pubDate>Thu, 03 Dec 2026 05:06:56 +0000</pubDate>
+      <itunes:duration>12:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The transformer and attention, without the math · plus: Claude on Apple Watch</title>
       <description>Anthropic ships a Claude app for Apple Watch, voice-only and on every plan including free, plus quick notes on ChatGPT's movie showtimes search and Amazon's open-weights Ergo model. Then the lesson: the twenty seventeen paper Attention Is All You Need, what attention actually does, why it ran so well on GPUs, and how predicting the next token turned into chatbots.
