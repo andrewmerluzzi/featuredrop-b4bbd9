@@ -22,7 +22,43 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 03 Dec 2026 05:06:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:02:33 +0000</lastBuildDate>
+    <item>
+      <title>Context windows and why models 'forget' · plus: ChatGPT Tax Checkup</title>
+      <description>ChatGPT adds Tax Checkup, a free US tool that estimates whether you'll owe or get a refund for the twenty twenty-six tax year and flags deductions to review before year-end; plus Gmail and Calendar help for Gemini on Android Auto. The lesson explains context windows: what fits, why long context costs more and gets used unevenly, and how 'memory' features really work through notes, retrieval and summaries.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Finances in ChatGPT — OpenAI
+• I asked ChatGPT for tax help—experts say I fell into a classic trap — CNBC
+• December Android Drop: Share moments with tap to share, video maker, and more — Google
+• Gemini on Android Auto adds Gmail and Calendar controls — Android Authority
+• Lost in the Middle: How Language Models Use Long Contexts — Liu et al., Transactions of the ACL
+• RULER: What's the Real Context Size of Your Long-Context Language Models? — NVIDIA (Hsieh et al.)
+• Context Rot: How Increasing Input Tokens Impacts LLM Performance — Chroma
+• Claude's memory — Simon Willison
+• ChatGPT's new memory — Simon Willison
+• Use Claude's chat search and memory to build on previous context — Anthropic</description>
+      <itunes:summary>ChatGPT adds Tax Checkup, a free US tool that estimates whether you'll owe or get a refund for the twenty twenty-six tax year and flags deductions to review before year-end; plus Gmail and Calendar help for Gemini on Android Auto. The lesson explains context windows: what fits, why long context costs more and gets used unevenly, and how 'memory' features really work through notes, retrieval and summaries.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Finances in ChatGPT — OpenAI
+• I asked ChatGPT for tax help—experts say I fell into a classic trap — CNBC
+• December Android Drop: Share moments with tap to share, video maker, and more — Google
+• Gemini on Android Auto adds Gmail and Calendar controls — Android Authority
+• Lost in the Middle: How Language Models Use Long Contexts — Liu et al., Transactions of the ACL
+• RULER: What's the Real Context Size of Your Long-Context Language Models? — NVIDIA (Hsieh et al.)
+• Context Rot: How Increasing Input Tokens Impacts LLM Performance — Chroma
+• Claude's memory — Simon Willison
+• ChatGPT's new memory — Simon Willison
+• Use Claude's chat search and memory to build on previous context — Anthropic</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-04-054758.mp3" length="8384035" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-04-054758.mp3#8384035</guid>
+      <pubDate>Fri, 04 Dec 2026 13:02:28 +0000</pubDate>
+      <itunes:duration>11:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Pretraining vs post-training: how a text predictor becomes an assistant · plus: ChatGPT dots come to Plus</title>
       <description>OpenAI's always-on dot agents drop from Pro to the twenty-dollar Plus plan, and Google's Gemini 4 Live makes voice chat and live translation faster. Then the lesson: how a raw next-word predictor gets turned into a helpful assistant through supervised fine-tuning, reinforcement learning from human feedback and Constitutional AI, and why a model's personality and refusals come from that second stage.
