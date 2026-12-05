@@ -22,7 +22,51 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 04 Dec 2026 13:02:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:36:38 +0000</lastBuildDate>
+    <item>
+      <title>Why LLMs hallucinate, and what actually reduces it · plus: mid-conversation instructions in the Gemini API</title>
+      <description>A quiet feature day: one builder item, as Google lets developers change an agent's instructions and tools partway through a Gemini API conversation without losing the prompt cache. The lesson explains why language models hallucinate, from next-token prediction that rewards plausibility over truth to evaluations that reward guessing over saying 'I don't know', and what the evidence says actually reduces it: grounding, calibrated abstention, consistency checks and human verification.
+
+In this episode:
+• Introducing mid-conversation instructions in the Gemini API — Google
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Why language models hallucinate — OpenAI (Kalai, Nachum, Vempala, Zhang)
+• Language Models (Mostly) Know What They Know — Anthropic (Kadavath et al.)
+• GPT-4 Technical Report — OpenAI
+• OpenAI o3 and o4-mini System Card — OpenAI
+• OpenAI's GPT-5 is here with up to 80% fewer hallucinations — The Register
+• Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools — Stanford RegLab and HAI (Magesh et al.)
+• AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries — Stanford HAI
+• Detecting hallucinations in large language models using semantic entropy — Nature (Farquhar, Kossen, Kuhn, Gal)
+• Introducing the next generation of Vectara's hallucination leaderboard — Vectara
+• Hallucination leaderboard README — Vectara
+• Deloitte refunds Aussie gov after AI fabrications slip into $440K welfare report — The Register
+• Handling Hallucinations: A Reflection on the Last Three Years — UNC School of Law Library</description>
+      <itunes:summary>A quiet feature day: one builder item, as Google lets developers change an agent's instructions and tools partway through a Gemini API conversation without losing the prompt cache. The lesson explains why language models hallucinate, from next-token prediction that rewards plausibility over truth to evaluations that reward guessing over saying 'I don't know', and what the evidence says actually reduces it: grounding, calibrated abstention, consistency checks and human verification.
+
+In this episode:
+• Introducing mid-conversation instructions in the Gemini API — Google
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Why language models hallucinate — OpenAI (Kalai, Nachum, Vempala, Zhang)
+• Language Models (Mostly) Know What They Know — Anthropic (Kadavath et al.)
+• GPT-4 Technical Report — OpenAI
+• OpenAI o3 and o4-mini System Card — OpenAI
+• OpenAI's GPT-5 is here with up to 80% fewer hallucinations — The Register
+• Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools — Stanford RegLab and HAI (Magesh et al.)
+• AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries — Stanford HAI
+• Detecting hallucinations in large language models using semantic entropy — Nature (Farquhar, Kossen, Kuhn, Gal)
+• Introducing the next generation of Vectara's hallucination leaderboard — Vectara
+• Hallucination leaderboard README — Vectara
+• Deloitte refunds Aussie gov after AI fabrications slip into $440K welfare report — The Register
+• Handling Hallucinations: A Reflection on the Last Three Years — UNC School of Law Library</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-05-062130.mp3" length="7261227" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-05-062130.mp3#7261227</guid>
+      <pubDate>Sat, 05 Dec 2026 11:36:37 +0000</pubDate>
+      <itunes:duration>9:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Context windows and why models 'forget' · plus: ChatGPT Tax Checkup</title>
       <description>ChatGPT adds Tax Checkup, a free US tool that estimates whether you'll owe or get a refund for the twenty twenty-six tax year and flags deductions to review before year-end; plus Gmail and Calendar help for Gemini on Android Auto. The lesson explains context windows: what fits, why long context costs more and gets used unevenly, and how 'memory' features really work through notes, retrieval and summaries.
