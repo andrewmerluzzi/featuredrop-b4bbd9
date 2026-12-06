@@ -22,7 +22,47 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 05 Dec 2026 11:36:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:31:32 +0000</lastBuildDate>
+    <item>
+      <title>Reasoning models and test-time compute · plus: Gemini 4 Neon in Search AI Mode</title>
+      <description>A quiet feature window: Google adds Gemini 4 Neon as a pickable model in Search AI Mode for AI Pro and Ultra subscribers, and ChatGPT's composer predictions leave beta for Pro users in Codex. The lesson explains reasoning models: how chain-of-thought prompting became a trained skill through reinforcement learning, why spending compute at answer time improved math and code, what it costs in money and waiting time, and why the visible 'thinking' isn't a faithful transcript of what the model did.
+
+In this episode:
+• Google Brings Gemini 4 Neon to Search AI Mode for AI Pro and Ultra Subscribers — Android Headlines
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini Apps release notes — Google
+• Chain-of-Thought Prompting Elicits Reasoning in Large Language Models — Google Research (Wei et al.)
+• Large Language Models are Zero-Shot Reasoners — University of Tokyo and Google (Kojima et al.)
+• Learning to reason with LLMs — OpenAI
+• DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning — DeepSeek
+• Understanding R1-Zero-Like Training: A Critical Perspective — Liu et al.
+• Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Model Parameters — Snell, Lee, Xu, Kumar (ICLR 2025)
+• OpenAI o3 Breakthrough High Score on ARC-AGI-Pub — ARC Prize
+• Reasoning models don't always say what they think — Anthropic
+• New paper pushes back on Apple's LLM 'reasoning collapse' study — 9to5Mac</description>
+      <itunes:summary>A quiet feature window: Google adds Gemini 4 Neon as a pickable model in Search AI Mode for AI Pro and Ultra subscribers, and ChatGPT's composer predictions leave beta for Pro users in Codex. The lesson explains reasoning models: how chain-of-thought prompting became a trained skill through reinforcement learning, why spending compute at answer time improved math and code, what it costs in money and waiting time, and why the visible 'thinking' isn't a faithful transcript of what the model did.
+
+In this episode:
+• Google Brings Gemini 4 Neon to Search AI Mode for AI Pro and Ultra Subscribers — Android Headlines
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini Apps release notes — Google
+• Chain-of-Thought Prompting Elicits Reasoning in Large Language Models — Google Research (Wei et al.)
+• Large Language Models are Zero-Shot Reasoners — University of Tokyo and Google (Kojima et al.)
+• Learning to reason with LLMs — OpenAI
+• DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning — DeepSeek
+• Understanding R1-Zero-Like Training: A Critical Perspective — Liu et al.
+• Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Model Parameters — Snell, Lee, Xu, Kumar (ICLR 2025)
+• OpenAI o3 Breakthrough High Score on ARC-AGI-Pub — ARC Prize
+• Reasoning models don't always say what they think — Anthropic
+• New paper pushes back on Apple's LLM 'reasoning collapse' study — 9to5Mac</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-06-072655.mp3" length="6330822" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-06-072655.mp3#6330822</guid>
+      <pubDate>Sun, 06 Dec 2026 12:31:32 +0000</pubDate>
+      <itunes:duration>8:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Why LLMs hallucinate, and what actually reduces it · plus: mid-conversation instructions in the Gemini API</title>
       <description>A quiet feature day: one builder item, as Google lets developers change an agent's instructions and tools partway through a Gemini API conversation without losing the prompt cache. The lesson explains why language models hallucinate, from next-token prediction that rewards plausibility over truth to evaluations that reward guessing over saying 'I don't know', and what the evidence says actually reduces it: grounding, calibrated abstention, consistency checks and human verification.
