@@ -22,7 +22,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 06 Dec 2026 12:31:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:32:34 +0000</lastBuildDate>
+    <item>
+      <title>Scaling laws: the bet behind the AI boom</title>
+      <description>A quiet feature window since Friday, so today is lesson-only. Nora explains scaling laws: the 2020 OpenAI finding that model error falls predictably with more compute, data and parameters, DeepMind's 2022 Chinchilla correction, why labs now deliberately overtrain small models, and the debate about running out of human text, synthetic data and whether scaling has hit a wall.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini Apps release notes — Google
+• Muse AI agent from Meta is now available in the EU — TestingCatalog
+• Scaling Laws for Neural Language Models — OpenAI (Kaplan et al.)
+• Training Compute-Optimal Large Language Models — DeepMind (Hoffmann et al.)
+• An empirical analysis of compute-optimal large language model training — Google DeepMind
+• Introducing Meta Llama 3 — Meta
+• Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws — Sardana et al.
+• Will we run out of data? Limits of LLM scaling based on human-generated data — Epoch AI (Villalobos et al.)
+• AI models collapse when trained on recursively generated data — Nature (Shumailov et al.)
+• Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data — Gerstgrasser et al. (ICML 2024)
+• AI with reasoning power will be less predictable, Ilya Sutskever says — Reuters via RNZ
+• Are Emergent Abilities of Large Language Models a Mirage? — Schaeffer, Miranda, Koyejo (NeurIPS 2023)</description>
+      <itunes:summary>A quiet feature window since Friday, so today is lesson-only. Nora explains scaling laws: the 2020 OpenAI finding that model error falls predictably with more compute, data and parameters, DeepMind's 2022 Chinchilla correction, why labs now deliberately overtrain small models, and the debate about running out of human text, synthetic data and whether scaling has hit a wall.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini Apps release notes — Google
+• Muse AI agent from Meta is now available in the EU — TestingCatalog
+• Scaling Laws for Neural Language Models — OpenAI (Kaplan et al.)
+• Training Compute-Optimal Large Language Models — DeepMind (Hoffmann et al.)
+• An empirical analysis of compute-optimal large language model training — Google DeepMind
+• Introducing Meta Llama 3 — Meta
+• Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws — Sardana et al.
+• Will we run out of data? Limits of LLM scaling based on human-generated data — Epoch AI (Villalobos et al.)
+• AI models collapse when trained on recursively generated data — Nature (Shumailov et al.)
+• Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data — Gerstgrasser et al. (ICML 2024)
+• AI with reasoning power will be less predictable, Ilya Sutskever says — Reuters via RNZ
+• Are Emergent Abilities of Large Language Models a Mirage? — Schaeffer, Miranda, Koyejo (NeurIPS 2023)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-07-064656.mp3" length="6500997" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-07-064656.mp3#6500997</guid>
+      <pubDate>Mon, 07 Dec 2026 12:32:34 +0000</pubDate>
+      <itunes:duration>8:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Reasoning models and test-time compute · plus: Gemini 4 Neon in Search AI Mode</title>
       <description>A quiet feature window: Google adds Gemini 4 Neon as a pickable model in Search AI Mode for AI Pro and Ultra subscribers, and ChatGPT's composer predictions leave beta for Pro users in Codex. The lesson explains reasoning models: how chain-of-thought prompting became a trained skill through reinforcement learning, why spending compute at answer time improved math and code, what it costs in money and waiting time, and why the visible 'thinking' isn't a faithful transcript of what the model did.
