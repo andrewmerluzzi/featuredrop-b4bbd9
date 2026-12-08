@@ -22,7 +22,47 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 07 Dec 2026 12:32:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:52:45 +0000</lastBuildDate>
+    <item>
+      <title>GPUs, data centers, and the economics of inference · plus: Claude Projects one week later</title>
+      <description>A quiet feature day: Meta's Muse agent reaches the EU and Cursor makes its cloud coding agents multiplayer, plus a one-week check on Anthropic's redesigned Claude Projects ahead of its default switch-on for Team plans. The lesson follows the money and the megawatts: why Nvidia won, why inference is priced the way it is, how fast token prices are falling, and what the energy and water numbers actually say.
+
+In this episode:
+• Meet Muse: Your Personal AI Agent, Now in the EU — Meta
+• Multiplayer Agents Everywhere you Work — Cursor
+• Claude Projects coordinator: first look for comms teams — commswith.ai (Michael MacLennan)
+• Anthropic upgrades Claude Code Projects to run parallel AI workers (discussion) — Hacker News
+• New Claude Projects (2026): Threads, Team Rollout, Usage — Justin McKelvey
+• Claude release notes — Anthropic
+• ChatGPT release notes — OpenAI
+• LLM inference prices have fallen rapidly but unequally across tasks — Epoch AI
+• Measuring the environmental impact of AI inference — Google Cloud
+• Energy and AI: Executive summary — International Energy Agency
+• DOE Releases New Report Evaluating Increase in Electricity Demand from Data Centers — US Department of Energy
+• 2024 United States Data Center Energy Usage Report — Lawrence Berkeley National Laboratory
+• Making AI Less Thirsty: Uncovering and Addressing the Secret Water Footprint of AI Models — arXiv (Li, Yang, Islam, Ren)</description>
+      <itunes:summary>A quiet feature day: Meta's Muse agent reaches the EU and Cursor makes its cloud coding agents multiplayer, plus a one-week check on Anthropic's redesigned Claude Projects ahead of its default switch-on for Team plans. The lesson follows the money and the megawatts: why Nvidia won, why inference is priced the way it is, how fast token prices are falling, and what the energy and water numbers actually say.
+
+In this episode:
+• Meet Muse: Your Personal AI Agent, Now in the EU — Meta
+• Multiplayer Agents Everywhere you Work — Cursor
+• Claude Projects coordinator: first look for comms teams — commswith.ai (Michael MacLennan)
+• Anthropic upgrades Claude Code Projects to run parallel AI workers (discussion) — Hacker News
+• New Claude Projects (2026): Threads, Team Rollout, Usage — Justin McKelvey
+• Claude release notes — Anthropic
+• ChatGPT release notes — OpenAI
+• LLM inference prices have fallen rapidly but unequally across tasks — Epoch AI
+• Measuring the environmental impact of AI inference — Google Cloud
+• Energy and AI: Executive summary — International Energy Agency
+• DOE Releases New Report Evaluating Increase in Electricity Demand from Data Centers — US Department of Energy
+• 2024 United States Data Center Energy Usage Report — Lawrence Berkeley National Laboratory
+• Making AI Less Thirsty: Uncovering and Addressing the Secret Water Footprint of AI Models — arXiv (Li, Yang, Islam, Ren)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-08-055822.mp3" length="7196949" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-08-055822.mp3#7196949</guid>
+      <pubDate>Tue, 08 Dec 2026 12:52:45 +0000</pubDate>
+      <itunes:duration>9:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Scaling laws: the bet behind the AI boom</title>
       <description>A quiet feature window since Friday, so today is lesson-only. Nora explains scaling laws: the 2020 OpenAI finding that model error falls predictably with more compute, data and parameters, DeepMind's 2022 Chinchilla correction, why labs now deliberately overtrain small models, and the debate about running out of human text, synthetic data and whether scaling has hit a wall.
