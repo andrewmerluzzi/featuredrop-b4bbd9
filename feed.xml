@@ -22,7 +22,57 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 08 Dec 2026 12:52:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:31:35 +0000</lastBuildDate>
+    <item>
+      <title>Open-weight vs closed models · plus: Nano Banana 3</title>
+      <description>Google's Nano Banana 3 image model arrives with a redesigned Gemini image editor that can change one object at a time, split images into layers and make transparent backgrounds, and ChatGPT's dots get their own email address. The lesson untangles what 'open' really means for AI models, how far open-weight models trail the frontier, and the control, cost and security trade-offs governments face when choosing between them.
+
+In this episode:
+• Introducing Nano Banana 3 and a fresh new image experience in Gemini — Google
+• Nano Banana 3 brings precise creative control to your images — Google
+• Nano Banana 3 Review: Release Date, What's New, 5 Tests — Fuser
+• Nano Banana 3: Everything That's New and How It Compares — DataCamp
+• Nano Banana 3 Review: What's New and My Hands-On Tests — Gaurav Tiwari
+• Nano Banana 3 (discussion) — Hacker News
+• ChatGPT release notes — OpenAI
+• Gemini Notebook gets Comics powered by Nano Banana 3 — TestingCatalog
+• Claude release notes — Anthropic
+• Claudeの公式Apple Watchアプリがリリース — gori.me
+• The Open Source AI Definition 1.0 — Open Source Initiative
+• Meta's LLaMa license is still not Open Source — Open Source Initiative
+• Open models lag state-of-the-art closed models by 4 months — Epoch AI
+• Open-weight AI models are 6-7 months behind on cyber — Epoch AI
+• CAISI Evaluation of DeepSeek AI Models Finds Shortcomings and Risks — NIST
+• Dual-Use Foundation Models with Widely Available Model Weights — NTIA
+• BadLlama: cheaply removing safety fine-tuning from Llama 2-Chat 13B — arXiv (Gade, Lermen, Rogers-Smith, Ladish)
+• Introducing gpt-oss — OpenAI</description>
+      <itunes:summary>Google's Nano Banana 3 image model arrives with a redesigned Gemini image editor that can change one object at a time, split images into layers and make transparent backgrounds, and ChatGPT's dots get their own email address. The lesson untangles what 'open' really means for AI models, how far open-weight models trail the frontier, and the control, cost and security trade-offs governments face when choosing between them.
+
+In this episode:
+• Introducing Nano Banana 3 and a fresh new image experience in Gemini — Google
+• Nano Banana 3 brings precise creative control to your images — Google
+• Nano Banana 3 Review: Release Date, What's New, 5 Tests — Fuser
+• Nano Banana 3: Everything That's New and How It Compares — DataCamp
+• Nano Banana 3 Review: What's New and My Hands-On Tests — Gaurav Tiwari
+• Nano Banana 3 (discussion) — Hacker News
+• ChatGPT release notes — OpenAI
+• Gemini Notebook gets Comics powered by Nano Banana 3 — TestingCatalog
+• Claude release notes — Anthropic
+• Claudeの公式Apple Watchアプリがリリース — gori.me
+• The Open Source AI Definition 1.0 — Open Source Initiative
+• Meta's LLaMa license is still not Open Source — Open Source Initiative
+• Open models lag state-of-the-art closed models by 4 months — Epoch AI
+• Open-weight AI models are 6-7 months behind on cyber — Epoch AI
+• CAISI Evaluation of DeepSeek AI Models Finds Shortcomings and Risks — NIST
+• Dual-Use Foundation Models with Widely Available Model Weights — NTIA
+• BadLlama: cheaply removing safety fine-tuning from Llama 2-Chat 13B — arXiv (Gade, Lermen, Rogers-Smith, Ladish)
+• Introducing gpt-oss — OpenAI</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-09-062412.mp3" length="9201233" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-09-062412.mp3#9201233</guid>
+      <pubDate>Wed, 09 Dec 2026 11:31:35 +0000</pubDate>
+      <itunes:duration>12:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>GPUs, data centers, and the economics of inference · plus: Claude Projects one week later</title>
       <description>A quiet feature day: Meta's Muse agent reaches the EU and Cursor makes its cloud coding agents multiplayer, plus a one-week check on Anthropic's redesigned Claude Projects ahead of its default switch-on for Team plans. The lesson follows the money and the megawatts: why Nvidia won, why inference is priced the way it is, how fast token prices are falling, and what the energy and water numbers actually say.
