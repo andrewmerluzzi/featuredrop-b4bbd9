@@ -22,7 +22,77 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 09 Dec 2026 11:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:32:06 +0000</lastBuildDate>
+    <item>
+      <title>Multimodal models: how AI sees, hears and draws · plus: lab results in ChatGPT and Google's Gemini agent for Workspace</title>
+      <description>ChatGPT can now pull in Labcorp and Quest lab results and find doctor and lab appointments for US users on every consumer plan, Google starts rolling out its Gemini agent and 'minis' to Workspace business customers, and Anthropic opens Explore, a gallery for finding and remixing artifacts. The lesson explains how models turn images and sound into tokens, why voice assistants got fast in twenty twenty-four, and how image and video generators build pictures out of noise.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Introducing ChatGPT Health — OpenAI
+• An AI Assistant Can Interpret Those Lab Results for You — KFF Health News
+• Running your lab results by ChatGPT? Here's what to keep in mind — NPR
+• Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace — Google
+• Scaling the Gemini agent for every business — Google Cloud
+• Bringing the Gemini agent to businesses everywhere — Google
+• 'Gemini agent' and 'minis' for business are coming to Google Workspace — 9to5Google
+• Gemini Agent Rollout Gives AI Team Minis Work Email; Google's Posts Don't Say Who Can Email Them — TechTimes
+• Google Gemini Agent Puts the Agent Ahead of the Model — Futurum
+• Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees — VentureBeat
+• Google Just Put an AI Agent Inside Workspace: Gemini Agent and Minis Explained — DEV Community
+• Explore is now in beta — Anthropic
+• Find and build on artifacts your coworkers share — Anthropic
+• Anthropic launches Explore for sharing Claude creations, claim your username — 9to5Mac
+• Claude changelog — Anthropic
+• CarPlay's growing AI app lineup now includes Muse — 9to5Mac
+• OpenAI Tests ChatGPT's Dots Agent Making Outbound Phone Calls — AI Weekly (citing Bloomberg)
+• Gemini 4 Live Translate: Features, Pricing and Test Results (2026) — LiveLingo
+• Gemini 4 Live Translate: New Features and How It Compares — DataCamp
+• Gemini 4 Live and Gemini 4 Live Translate (discussion) — Hacker News
+• An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale — Google Research (arXiv)
+• Learning Transferable Visual Models From Natural Language Supervision (CLIP) — OpenAI (arXiv)
+• Vision (image token cost guidance) — Anthropic
+• Hello GPT-4o — OpenAI
+• Denoising Diffusion Probabilistic Models — Ho, Jain and Abbeel (arXiv)
+• High-Resolution Image Synthesis with Latent Diffusion Models — Rombach et al. (arXiv)
+• Video generation models as world simulators — OpenAI</description>
+      <itunes:summary>ChatGPT can now pull in Labcorp and Quest lab results and find doctor and lab appointments for US users on every consumer plan, Google starts rolling out its Gemini agent and 'minis' to Workspace business customers, and Anthropic opens Explore, a gallery for finding and remixing artifacts. The lesson explains how models turn images and sound into tokens, why voice assistants got fast in twenty twenty-four, and how image and video generators build pictures out of noise.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Introducing ChatGPT Health — OpenAI
+• An AI Assistant Can Interpret Those Lab Results for You — KFF Health News
+• Running your lab results by ChatGPT? Here's what to keep in mind — NPR
+• Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace — Google
+• Scaling the Gemini agent for every business — Google Cloud
+• Bringing the Gemini agent to businesses everywhere — Google
+• 'Gemini agent' and 'minis' for business are coming to Google Workspace — 9to5Google
+• Gemini Agent Rollout Gives AI Team Minis Work Email; Google's Posts Don't Say Who Can Email Them — TechTimes
+• Google Gemini Agent Puts the Agent Ahead of the Model — Futurum
+• Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees — VentureBeat
+• Google Just Put an AI Agent Inside Workspace: Gemini Agent and Minis Explained — DEV Community
+• Explore is now in beta — Anthropic
+• Find and build on artifacts your coworkers share — Anthropic
+• Anthropic launches Explore for sharing Claude creations, claim your username — 9to5Mac
+• Claude changelog — Anthropic
+• CarPlay's growing AI app lineup now includes Muse — 9to5Mac
+• OpenAI Tests ChatGPT's Dots Agent Making Outbound Phone Calls — AI Weekly (citing Bloomberg)
+• Gemini 4 Live Translate: Features, Pricing and Test Results (2026) — LiveLingo
+• Gemini 4 Live Translate: New Features and How It Compares — DataCamp
+• Gemini 4 Live and Gemini 4 Live Translate (discussion) — Hacker News
+• An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale — Google Research (arXiv)
+• Learning Transferable Visual Models From Natural Language Supervision (CLIP) — OpenAI (arXiv)
+• Vision (image token cost guidance) — Anthropic
+• Hello GPT-4o — OpenAI
+• Denoising Diffusion Probabilistic Models — Ho, Jain and Abbeel (arXiv)
+• High-Resolution Image Synthesis with Latent Diffusion Models — Rombach et al. (arXiv)
+• Video generation models as world simulators — OpenAI</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-10-083709.mp3" length="11339789" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-10-083709.mp3#11339789</guid>
+      <pubDate>Thu, 10 Dec 2026 14:32:06 +0000</pubDate>
+      <itunes:duration>15:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Open-weight vs closed models · plus: Nano Banana 3</title>
       <description>Google's Nano Banana 3 image model arrives with a redesigned Gemini image editor that can change one object at a time, split images into layers and make transparent backgrounds, and ChatGPT's dots get their own email address. The lesson untangles what 'open' really means for AI models, how far open-weight models trail the frontier, and the control, cost and security trade-offs governments face when choosing between them.
