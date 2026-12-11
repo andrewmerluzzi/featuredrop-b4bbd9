@@ -22,7 +22,89 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 10 Dec 2026 14:32:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:18:20 +0000</lastBuildDate>
+    <item>
+      <title>Benchmarks: how to read the leaderboard skeptically · plus: Claude Duet drops its waitlist</title>
+      <description>Anthropic takes Claude Duet, its always-on work agent, out of research preview: no waitlist, more than one hundred fifty countries, a new Mac app and fewer approval prompts. Gemini in Chrome can now apply your saved skills automatically, and Google ships a new transcription model. The lesson explains how AI benchmarks work, the three ways they mislead (contamination, saturation and Goodhart's law), and why METR's task-length measure is a useful but noisy trend line.
+
+In this episode:
+• Claude Duet is out of research preview — Anthropic
+• Work has a new rhythm with Claude Duet — Anthropic
+• Introducing Claude Duet — Anthropic
+• Anthropic officially launches Claude Duet in more than 150 countries without a waitlist — The Decoder
+• Claude Duet drops waitlist, expands to more than 150 countries — 9to5Mac
+• Vibe check: Duet, Anthropic's always-on agent — Every
+• Claude Duet: an honest review — How I AI (Claire Vo)
+• Anthropic details Claude Duet security safeguards — Help Net Security
+• Claude Duet launch discussion — Hacker News
+• Duet is the future (discussion) — Hacker News
+• New ways to build and use skills in Gemini in Chrome — Google
+• Use skills in Gemini in Chrome — Google
+• Gemini in Chrome can now automatically apply saved AI skills — TechCrunch
+• Google Adds Chat-Based Skill Building to Gemini in Chrome — MacRumors
+• Gemini Transcribe 1 — Google
+• Gemini API pricing — Google
+• Measuring Massive Multitask Language Understanding — arXiv (Hendrycks et al.)
+• Are We Done with MMLU? — arXiv (Gema et al.)
+• GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark — arXiv (Rein et al.)
+• SWE-bench: Can Language Models Resolve Real-World GitHub Issues? — arXiv (Jimenez et al.)
+• SWE-Bench+: Enhanced Coding Benchmark for LLMs — arXiv (Aleithan et al.)
+• Why we no longer evaluate SWE-bench Verified — OpenAI
+• A Careful Examination of Large Language Model Performance on Grade School Arithmetic (GSM1k) — arXiv (Zhang et al., Scale AI)
+• OpenAI o3 breakthrough high score on ARC-AGI-Pub — ARC Prize
+• Announcing ARC-AGI-2 and ARC Prize 2025 — ARC Prize
+• The Leaderboard Illusion — arXiv (Singh et al.)
+• Meta's vanilla Maverick AI model ranks below rivals on a popular chat benchmark — TechCrunch
+• AI Index 2025: Technical performance — Stanford HAI
+• Humanity's Last Exam — arXiv (CAIS and Scale AI)
+• Introducing deep research — OpenAI
+• Measuring AI Ability to Complete Long Tasks — arXiv (METR)
+• Q4 2026 capability update — METR
+• Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity — METR
+• Goodhart's law — University of Cambridge</description>
+      <itunes:summary>Anthropic takes Claude Duet, its always-on work agent, out of research preview: no waitlist, more than one hundred fifty countries, a new Mac app and fewer approval prompts. Gemini in Chrome can now apply your saved skills automatically, and Google ships a new transcription model. The lesson explains how AI benchmarks work, the three ways they mislead (contamination, saturation and Goodhart's law), and why METR's task-length measure is a useful but noisy trend line.
+
+In this episode:
+• Claude Duet is out of research preview — Anthropic
+• Work has a new rhythm with Claude Duet — Anthropic
+• Introducing Claude Duet — Anthropic
+• Anthropic officially launches Claude Duet in more than 150 countries without a waitlist — The Decoder
+• Claude Duet drops waitlist, expands to more than 150 countries — 9to5Mac
+• Vibe check: Duet, Anthropic's always-on agent — Every
+• Claude Duet: an honest review — How I AI (Claire Vo)
+• Anthropic details Claude Duet security safeguards — Help Net Security
+• Claude Duet launch discussion — Hacker News
+• Duet is the future (discussion) — Hacker News
+• New ways to build and use skills in Gemini in Chrome — Google
+• Use skills in Gemini in Chrome — Google
+• Gemini in Chrome can now automatically apply saved AI skills — TechCrunch
+• Google Adds Chat-Based Skill Building to Gemini in Chrome — MacRumors
+• Gemini Transcribe 1 — Google
+• Gemini API pricing — Google
+• Measuring Massive Multitask Language Understanding — arXiv (Hendrycks et al.)
+• Are We Done with MMLU? — arXiv (Gema et al.)
+• GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark — arXiv (Rein et al.)
+• SWE-bench: Can Language Models Resolve Real-World GitHub Issues? — arXiv (Jimenez et al.)
+• SWE-Bench+: Enhanced Coding Benchmark for LLMs — arXiv (Aleithan et al.)
+• Why we no longer evaluate SWE-bench Verified — OpenAI
+• A Careful Examination of Large Language Model Performance on Grade School Arithmetic (GSM1k) — arXiv (Zhang et al., Scale AI)
+• OpenAI o3 breakthrough high score on ARC-AGI-Pub — ARC Prize
+• Announcing ARC-AGI-2 and ARC Prize 2025 — ARC Prize
+• The Leaderboard Illusion — arXiv (Singh et al.)
+• Meta's vanilla Maverick AI model ranks below rivals on a popular chat benchmark — TechCrunch
+• AI Index 2025: Technical performance — Stanford HAI
+• Humanity's Last Exam — arXiv (CAIS and Scale AI)
+• Introducing deep research — OpenAI
+• Measuring AI Ability to Complete Long Tasks — arXiv (METR)
+• Q4 2026 capability update — METR
+• Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity — METR
+• Goodhart's law — University of Cambridge</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-11-070859.mp3" length="9992783" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-11-070859.mp3#9992783</guid>
+      <pubDate>Fri, 11 Dec 2026 12:18:20 +0000</pubDate>
+      <itunes:duration>13:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Multimodal models: how AI sees, hears and draws · plus: lab results in ChatGPT and Google's Gemini agent for Workspace</title>
       <description>ChatGPT can now pull in Labcorp and Quest lab results and find doctor and lab appointments for US users on every consumer plan, Google starts rolling out its Gemini agent and 'minis' to Workspace business customers, and Anthropic opens Explore, a gallery for finding and remixing artifacts. The lesson explains how models turn images and sound into tokens, why voice assistants got fast in twenty twenty-four, and how image and video generators build pictures out of noise.
