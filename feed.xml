@@ -22,7 +22,55 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 11 Dec 2026 12:18:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:28:06 +0000</lastBuildDate>
+    <item>
+      <title>Prompting: what still matters and what's folklore · plus: GPT-6.3 Astra</title>
+      <description>OpenAI's new flagship GPT-6.3 Astra brings video and audio understanding to ChatGPT, triple the usage on paid plans and an hours-long persistent mode for developers; Google adds installable plugins to the Gemini app. Then the lesson: which prompting tricks the evidence says are folklore, which faded as models improved, and why context, examples and a clear brief still matter.
+
+In this episode:
+• Introducing GPT-6.3 Astra — OpenAI
+• ChatGPT release notes — OpenAI
+• Video understanding in ChatGPT (help article) — OpenAI
+• GPT-6.3 Astra — Simon Willison
+• GPT-6.3 Astra discussion — Hacker News
+• Get more out of the Gemini app with new plugins — Google Workspace Updates
+• As Google launches its AI agent minis, Meta's Muse comes to Messenger — TechCrunch
+• Less busywork, more room to grow: Muse for Small Business launches in Australia — Meta
+• Introducing ElevenAI: Building for the hybrid workforce — ElevenLabs
+• Prompting best practices — Anthropic
+• Effective context engineering for AI agents — Anthropic
+• Prompting Science Report 1: Prompt Engineering is Complicated and Contingent — Wharton Generative AI Labs
+• Prompting Science Report 2: The Decreasing Value of Chain of Thought in Prompting — Wharton Generative AI Labs
+• Prompting Science Report 3 (threats and tips) — Wharton Generative AI Labs
+• Prompting Science Report 4: Playing Pretend: Expert Personas Don't Improve Factual Accuracy — Wharton Generative AI Labs
+• Large Language Models are Zero-Shot Reasoners — Kojima et al., NeurIPS 2022
+• Language Models are Few-Shot Learners — OpenAI (Brown et al.)</description>
+      <itunes:summary>OpenAI's new flagship GPT-6.3 Astra brings video and audio understanding to ChatGPT, triple the usage on paid plans and an hours-long persistent mode for developers; Google adds installable plugins to the Gemini app. Then the lesson: which prompting tricks the evidence says are folklore, which faded as models improved, and why context, examples and a clear brief still matter.
+
+In this episode:
+• Introducing GPT-6.3 Astra — OpenAI
+• ChatGPT release notes — OpenAI
+• Video understanding in ChatGPT (help article) — OpenAI
+• GPT-6.3 Astra — Simon Willison
+• GPT-6.3 Astra discussion — Hacker News
+• Get more out of the Gemini app with new plugins — Google Workspace Updates
+• As Google launches its AI agent minis, Meta's Muse comes to Messenger — TechCrunch
+• Less busywork, more room to grow: Muse for Small Business launches in Australia — Meta
+• Introducing ElevenAI: Building for the hybrid workforce — ElevenLabs
+• Prompting best practices — Anthropic
+• Effective context engineering for AI agents — Anthropic
+• Prompting Science Report 1: Prompt Engineering is Complicated and Contingent — Wharton Generative AI Labs
+• Prompting Science Report 2: The Decreasing Value of Chain of Thought in Prompting — Wharton Generative AI Labs
+• Prompting Science Report 3 (threats and tips) — Wharton Generative AI Labs
+• Prompting Science Report 4: Playing Pretend: Expert Personas Don't Improve Factual Accuracy — Wharton Generative AI Labs
+• Large Language Models are Zero-Shot Reasoners — Kojima et al., NeurIPS 2022
+• Language Models are Few-Shot Learners — OpenAI (Brown et al.)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-12-061739.mp3" length="11176425" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-12-061739.mp3#11176425</guid>
+      <pubDate>Sat, 12 Dec 2026 11:28:05 +0000</pubDate>
+      <itunes:duration>15:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Benchmarks: how to read the leaderboard skeptically · plus: Claude Duet drops its waitlist</title>
       <description>Anthropic takes Claude Duet, its always-on work agent, out of research preview: no waitlist, more than one hundred fifty countries, a new Mac app and fewer approval prompts. Gemini in Chrome can now apply your saved skills automatically, and Google ships a new transcription model. The lesson explains how AI benchmarks work, the three ways they mislead (contamination, saturation and Goodhart's law), and why METR's task-length measure is a useful but noisy trend line.
