@@ -22,7 +22,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 12 Dec 2026 11:28:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:08:49 +0000</lastBuildDate>
+    <item>
+      <title>RAG: giving a model your documents · plus: Gemini Notebook moves to Gemini 4</title>
+      <description>Google moves Gemini Notebook's chat onto Gemini 4, claiming far fewer hallucinations and better handling of big notebooks, and adds a switch to turn off web search; plus quick notes on new Gemini connected apps, typing during Gemini Live, and custom merch from ChatGPT Images. Then the lesson: retrieval-augmented generation, the pattern behind every 'chat with your documents' product, how it works, why it became the enterprise default, and where it breaks, from Stanford's legal-tools study to GOV.UK Chat.
+
+In this episode:
+• Raising the bar on quality in Gemini Notebook — Google
+• Gemini Notebook gets Gemini 4 with 93% fewer hallucinations — TestingCatalog
+• Gemini Notebook Gemini 4 upgrade — Android Authority
+• Hand off more to-dos with new connected apps in Gemini — Google
+• Google Rolls Out Gemini Live Redesign That Lets Users Type Prompts While Voice Stays Active — Wisevoter (citing 9to5Google)
+• ChatGPT release notes — OpenAI
+• Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks — Lewis et al., Facebook AI Research, UCL, NYU (NeurIPS 2020)
+• Introducing Contextual Retrieval — Anthropic
+• Lost in the Middle: How Language Models Use Long Contexts — Liu et al., Stanford
+• Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools — Magesh et al., Stanford RegLab and HAI
+• AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries — Stanford HAI
+• The findings of our first generative AI experiment: GOV.UK Chat — Government Digital Service
+• 5 things we learned testing GOV.UK Chat, an AI assistant for government — Government Digital Service
+• Developing GOV.UK Chat: our data science and AI engineering journey — Government Digital Service</description>
+      <itunes:summary>Google moves Gemini Notebook's chat onto Gemini 4, claiming far fewer hallucinations and better handling of big notebooks, and adds a switch to turn off web search; plus quick notes on new Gemini connected apps, typing during Gemini Live, and custom merch from ChatGPT Images. Then the lesson: retrieval-augmented generation, the pattern behind every 'chat with your documents' product, how it works, why it became the enterprise default, and where it breaks, from Stanford's legal-tools study to GOV.UK Chat.
+
+In this episode:
+• Raising the bar on quality in Gemini Notebook — Google
+• Gemini Notebook gets Gemini 4 with 93% fewer hallucinations — TestingCatalog
+• Gemini Notebook Gemini 4 upgrade — Android Authority
+• Hand off more to-dos with new connected apps in Gemini — Google
+• Google Rolls Out Gemini Live Redesign That Lets Users Type Prompts While Voice Stays Active — Wisevoter (citing 9to5Google)
+• ChatGPT release notes — OpenAI
+• Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks — Lewis et al., Facebook AI Research, UCL, NYU (NeurIPS 2020)
+• Introducing Contextual Retrieval — Anthropic
+• Lost in the Middle: How Language Models Use Long Contexts — Liu et al., Stanford
+• Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools — Magesh et al., Stanford RegLab and HAI
+• AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries — Stanford HAI
+• The findings of our first generative AI experiment: GOV.UK Chat — Government Digital Service
+• 5 things we learned testing GOV.UK Chat, an AI assistant for government — Government Digital Service
+• Developing GOV.UK Chat: our data science and AI engineering journey — Government Digital Service</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-13-000002.mp3" length="8466800" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-13-000002.mp3#8466800</guid>
+      <pubDate>Sun, 13 Dec 2026 05:08:49 +0000</pubDate>
+      <itunes:duration>11:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Prompting: what still matters and what's folklore · plus: GPT-6.3 Astra</title>
       <description>OpenAI's new flagship GPT-6.3 Astra brings video and audio understanding to ChatGPT, triple the usage on paid plans and an hours-long persistent mode for developers; Google adds installable plugins to the Gemini app. Then the lesson: which prompting tricks the evidence says are folklore, which faded as models improved, and why context, examples and a clear brief still matter.
