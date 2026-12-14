@@ -22,7 +22,45 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 13 Dec 2026 05:08:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:52:31 +0000</lastBuildDate>
+    <item>
+      <title>Tool use: when models stopped just talking and started doing · plus: Claude Code reads your VS Code terminal</title>
+      <description>A quiet news weekend, so just one small item: Claude Code's VS Code extension can now look at your recent terminal output and open tabs, so you can ask why a build failed without pasting anything. Then the lesson: tool use, or function calling, the unglamorous mechanism behind every agent, from ReAct and Toolformer to OpenAI's June twenty twenty-three launch, how the call, result, next-step loop works, and why the model never actually touches the tool.
+
+In this episode:
+• Ask about your VS Code terminal — Anthropic
+• Claude changelog — Anthropic
+• ChatGPT release notes — OpenAI
+• Gemini Apps release notes — Google
+• Google Workspace Updates — Google
+• Function calling and other API updates — OpenAI
+• ReAct: Synergizing Reasoning and Acting in Language Models — Yao et al. (ICLR 2023)
+• Toolformer: Language Models Can Teach Themselves to Use Tools — Schick et al., Meta AI
+• WebGPT: Browser-assisted question-answering with human feedback — Nakano et al., OpenAI
+• Tool use with Claude: overview — Anthropic
+• Introducing Structured Outputs in the API — OpenAI
+• Berkeley Function Calling Leaderboard — UC Berkeley Gorilla project</description>
+      <itunes:summary>A quiet news weekend, so just one small item: Claude Code's VS Code extension can now look at your recent terminal output and open tabs, so you can ask why a build failed without pasting anything. Then the lesson: tool use, or function calling, the unglamorous mechanism behind every agent, from ReAct and Toolformer to OpenAI's June twenty twenty-three launch, how the call, result, next-step loop works, and why the model never actually touches the tool.
+
+In this episode:
+• Ask about your VS Code terminal — Anthropic
+• Claude changelog — Anthropic
+• ChatGPT release notes — OpenAI
+• Gemini Apps release notes — Google
+• Google Workspace Updates — Google
+• Function calling and other API updates — OpenAI
+• ReAct: Synergizing Reasoning and Acting in Language Models — Yao et al. (ICLR 2023)
+• Toolformer: Language Models Can Teach Themselves to Use Tools — Schick et al., Meta AI
+• WebGPT: Browser-assisted question-answering with human feedback — Nakano et al., OpenAI
+• Tool use with Claude: overview — Anthropic
+• Introducing Structured Outputs in the API — OpenAI
+• Berkeley Function Calling Leaderboard — UC Berkeley Gorilla project</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-14-074543.mp3" length="7175652" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-14-074543.mp3#7175652</guid>
+      <pubDate>Mon, 14 Dec 2026 12:52:31 +0000</pubDate>
+      <itunes:duration>9:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>RAG: giving a model your documents · plus: Gemini Notebook moves to Gemini 4</title>
       <description>Google moves Gemini Notebook's chat onto Gemini 4, claiming far fewer hallucinations and better handling of big notebooks, and adds a switch to turn off web search; plus quick notes on new Gemini connected apps, typing during Gemini Live, and custom merch from ChatGPT Images. Then the lesson: retrieval-augmented generation, the pattern behind every 'chat with your documents' product, how it works, why it became the enterprise default, and where it breaks, from Stanford's legal-tools study to GOV.UK Chat.
