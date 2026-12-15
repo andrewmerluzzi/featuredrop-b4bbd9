@@ -22,7 +22,63 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 12:52:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:45:24 +0000</lastBuildDate>
+    <item>
+      <title>MCP, connectors, and plugins: the USB port for AI · plus: the new Gemini agent and ChatGPT Skydive</title>
+      <description>A crowded Monday of launches: Google rebuilt its free Gemini agent into one continuous Agent tab with a morning rundown and proactive nudges, OpenAI shipped Skydive, a startlingly fast way for ChatGPT to see and drive your Mac, and merged ChatGPT's Chat and Work tabs, and Claude can now build live Home Screen widgets. Then the lesson: the Model Context Protocol, the open standard behind connectors and plugins, why one plug beat a thousand custom integrations, and why it standardizes the connection but not the trust.
+
+In this episode:
+• Meet the new Gemini agent, built to stay steps ahead — Google
+• Gemini Apps release notes — Google
+• Google overhauls its Gemini AI agent to better compete with Muse and Dots — CNBC
+• Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant — The Decoder
+• Google adds a proactive Gemini agent to the Gemini app — Sulat
+• Meet Skydive — OpenAI
+• ChatGPT release notes — OpenAI
+• OpenAI's Skydive Redefines Computer Use, Again — MacStories
+• OpenAI's Skydive makes for 10x-26x faster Realtime Computer Use — Latent Space
+• OpenAI's Skydive Runs Your Mac By Voice, Starting At $100 A Month — Forbes
+• OpenAI merges Chat and Work into one ChatGPT experience for Pro users — Crypto Briefing
+• Ask Claude for a Home Screen widget — Anthropic
+• Make your own Home Screen widgets with Claude for iOS — Anthropic
+• Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad — MacRumors
+• Claude Design is now built into Claude — Anthropic
+• Move chats into projects — Anthropic
+• Introducing the Model Context Protocol — Anthropic
+• Model Context Protocol specification — Model Context Protocol
+• MCP Security Notification: Tool Poisoning Attacks — Invariant Labs
+• GitHub MCP Exploited: Accessing private repositories via MCP — Invariant Labs
+• The lethal trifecta for AI agents — Simon Willison</description>
+      <itunes:summary>A crowded Monday of launches: Google rebuilt its free Gemini agent into one continuous Agent tab with a morning rundown and proactive nudges, OpenAI shipped Skydive, a startlingly fast way for ChatGPT to see and drive your Mac, and merged ChatGPT's Chat and Work tabs, and Claude can now build live Home Screen widgets. Then the lesson: the Model Context Protocol, the open standard behind connectors and plugins, why one plug beat a thousand custom integrations, and why it standardizes the connection but not the trust.
+
+In this episode:
+• Meet the new Gemini agent, built to stay steps ahead — Google
+• Gemini Apps release notes — Google
+• Google overhauls its Gemini AI agent to better compete with Muse and Dots — CNBC
+• Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant — The Decoder
+• Google adds a proactive Gemini agent to the Gemini app — Sulat
+• Meet Skydive — OpenAI
+• ChatGPT release notes — OpenAI
+• OpenAI's Skydive Redefines Computer Use, Again — MacStories
+• OpenAI's Skydive makes for 10x-26x faster Realtime Computer Use — Latent Space
+• OpenAI's Skydive Runs Your Mac By Voice, Starting At $100 A Month — Forbes
+• OpenAI merges Chat and Work into one ChatGPT experience for Pro users — Crypto Briefing
+• Ask Claude for a Home Screen widget — Anthropic
+• Make your own Home Screen widgets with Claude for iOS — Anthropic
+• Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad — MacRumors
+• Claude Design is now built into Claude — Anthropic
+• Move chats into projects — Anthropic
+• Introducing the Model Context Protocol — Anthropic
+• Model Context Protocol specification — Model Context Protocol
+• MCP Security Notification: Tool Poisoning Attacks — Invariant Labs
+• GitHub MCP Exploited: Accessing private repositories via MCP — Invariant Labs
+• The lethal trifecta for AI agents — Simon Willison</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-15-063912.mp3" length="463635" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-15-063912.mp3#463635</guid>
+      <pubDate>Tue, 15 Dec 2026 11:45:24 +0000</pubDate>
+      <itunes:duration>0:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tool use: when models stopped just talking and started doing · plus: Claude Code reads your VS Code terminal</title>
       <description>A quiet news weekend, so just one small item: Claude Code's VS Code extension can now look at your recent terminal output and open tabs, so you can ask why a build failed without pasting anything. Then the lesson: tool use, or function calling, the unglamorous mechanism behind every agent, from ReAct and Toolformer to OpenAI's June twenty twenty-three launch, how the call, result, next-step loop works, and why the model never actually touches the tool.
