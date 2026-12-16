@@ -22,7 +22,85 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 15 Dec 2026 11:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:12:29 +0000</lastBuildDate>
+    <item>
+      <title>Agents: what the word actually means · plus: Gemini for Mac reads your Apple apps, and Siri goes bulk</title>
+      <description>Gemini's Mac app can now search and draft from Apple Mail, Messages, Notes, Calendar and Reminders, and its computer use goes free in four countries; iOS twenty-seven point three lets Siri act on up to a thousand items at once. Plus one-week-later checks on Nano Banana three and dot email. Then the lesson: what an agent actually is (model, tools, loop, goal), autonomy as a design choice, why reliability compounds badly over many steps, and what METR's time-horizon trend does and doesn't tell you.
+
+In this episode:
+• Gemini Apps release notes (2026.12.15) — Google
+• Gemini for Mac adds Messages and Mail integrations — 9to5Google
+• Gemini desktop updates for Mac and Windows — Android Authority
+• Gemini now connects with Apple apps on your Mac and gets computer use as an unexpected free perk — Digital Trends
+• Gemini for Mac makes computer use free — MacRumors
+• About iOS 27 Updates — Apple
+• iOS and iPadOS 27.3 release notes — Apple
+• iOS 27.3 release notes — 9to5Mac
+• iOS 27.3 makes Siri better in three ways — 9to5Mac
+• HomePod Software 27.3 brings Siri AI to HomePod mini 2 — MacRumors
+• Apple Intelligence features are available to users in China — Apple
+• Meta's impressive Muse AI is finally available for Windows 11 — Windows Central
+• Meta Muse AI agent arrives on Windows as a native app — SQ Magazine
+• Meta brings Muse to India after forcing Instinct off WhatsApp — TechCrunch
+• Claude changelog — Anthropic
+• Nano Banana 3: editability is all you need (AINews) — Latent Space
+• Testing Nano Banana 3 on hypothetical things — Jeff Kaufman, LessWrong
+• Gemini community thread on over-processed portraits — Google Gemini Community
+• ChatGPT release notes — OpenAI
+• Dots channels: email — OpenAI
+• OpenAI dots — Flavio Copes
+• Building effective agents — Anthropic
+• I think agent may finally have a widely enough agreed upon definition — Simon Willison
+• Artificial Intelligence: A Modern Approach, chapter 2 (1995) — Russell and Norvig
+• Levels of Autonomy for AI Agents — Knight First Amendment Institute (Feng, McDonald, Zhang)
+• Is there a half-life for the success rates of AI agents? — Toby Ord, arXiv
+• TheAgentCompany: benchmarking LLM agents on consequential real-world tasks — Carnegie Mellon University, arXiv
+• tau-bench: a benchmark for tool-agent-user interaction in real-world domains — Sierra, arXiv
+• Measuring AI Ability to Complete Long Tasks — METR, arXiv
+• Time Horizon 1.1 — METR
+• AI R&amp;D-relevant model capabilities are improving rapidly and are getting harder to measure — METR
+• AI helpers could coach people into careers and help them move home — UK Department for Science, Innovation and Technology</description>
+      <itunes:summary>Gemini's Mac app can now search and draft from Apple Mail, Messages, Notes, Calendar and Reminders, and its computer use goes free in four countries; iOS twenty-seven point three lets Siri act on up to a thousand items at once. Plus one-week-later checks on Nano Banana three and dot email. Then the lesson: what an agent actually is (model, tools, loop, goal), autonomy as a design choice, why reliability compounds badly over many steps, and what METR's time-horizon trend does and doesn't tell you.
+
+In this episode:
+• Gemini Apps release notes (2026.12.15) — Google
+• Gemini for Mac adds Messages and Mail integrations — 9to5Google
+• Gemini desktop updates for Mac and Windows — Android Authority
+• Gemini now connects with Apple apps on your Mac and gets computer use as an unexpected free perk — Digital Trends
+• Gemini for Mac makes computer use free — MacRumors
+• About iOS 27 Updates — Apple
+• iOS and iPadOS 27.3 release notes — Apple
+• iOS 27.3 release notes — 9to5Mac
+• iOS 27.3 makes Siri better in three ways — 9to5Mac
+• HomePod Software 27.3 brings Siri AI to HomePod mini 2 — MacRumors
+• Apple Intelligence features are available to users in China — Apple
+• Meta's impressive Muse AI is finally available for Windows 11 — Windows Central
+• Meta Muse AI agent arrives on Windows as a native app — SQ Magazine
+• Meta brings Muse to India after forcing Instinct off WhatsApp — TechCrunch
+• Claude changelog — Anthropic
+• Nano Banana 3: editability is all you need (AINews) — Latent Space
+• Testing Nano Banana 3 on hypothetical things — Jeff Kaufman, LessWrong
+• Gemini community thread on over-processed portraits — Google Gemini Community
+• ChatGPT release notes — OpenAI
+• Dots channels: email — OpenAI
+• OpenAI dots — Flavio Copes
+• Building effective agents — Anthropic
+• I think agent may finally have a widely enough agreed upon definition — Simon Willison
+• Artificial Intelligence: A Modern Approach, chapter 2 (1995) — Russell and Norvig
+• Levels of Autonomy for AI Agents — Knight First Amendment Institute (Feng, McDonald, Zhang)
+• Is there a half-life for the success rates of AI agents? — Toby Ord, arXiv
+• TheAgentCompany: benchmarking LLM agents on consequential real-world tasks — Carnegie Mellon University, arXiv
+• tau-bench: a benchmark for tool-agent-user interaction in real-world domains — Sierra, arXiv
+• Measuring AI Ability to Complete Long Tasks — METR, arXiv
+• Time Horizon 1.1 — METR
+• AI R&amp;D-relevant model capabilities are improving rapidly and are getting harder to measure — METR
+• AI helpers could coach people into careers and help them move home — UK Department for Science, Innovation and Technology</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-16-000007.mp3" length="10175860" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-16-000007.mp3#10175860</guid>
+      <pubDate>Wed, 16 Dec 2026 05:12:28 +0000</pubDate>
+      <itunes:duration>13:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>MCP, connectors, and plugins: the USB port for AI · plus: the new Gemini agent and ChatGPT Skydive</title>
       <description>A crowded Monday of launches: Google rebuilt its free Gemini agent into one continuous Agent tab with a morning rundown and proactive nudges, OpenAI shipped Skydive, a startlingly fast way for ChatGPT to see and drive your Mac, and merged ChatGPT's Chat and Work tabs, and Claude can now build live Home Screen widgets. Then the lesson: the Model Context Protocol, the open standard behind connectors and plugins, why one plug beat a thousand custom integrations, and why it standardizes the connection but not the trust.
