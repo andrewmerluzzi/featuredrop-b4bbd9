@@ -22,7 +22,57 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 16 Dec 2026 05:12:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:39:09 +0000</lastBuildDate>
+    <item>
+      <title>Computer-use agents: why clicking is the hard way · plus: Sign in with Claude</title>
+      <description>A light news day: Anthropic lets people sign in to plugins and apps with their Claude account, ChatGPT dots get email on the Plus plan, and a one-week-later check on Google's Workspace agent as it opens to Business plans. The lesson explains how computer-use agents see screens and click, why that is slow and error-prone compared with APIs, and where it earns its keep, especially for legacy systems with no API.
+
+In this episode:
+• Sign in to plugins with your Claude account (changelog) — Anthropic
+• Connect plugins with your Claude account — Anthropic
+• Claude changelog — Anthropic
+• Sign in with Claude Is Live in Beta for 22 Plugins — DEV Community
+• Anthropic Launches Sign in With Claude to Hook 22 Plugin Partners — AlphaSignal
+• ChatGPT release notes — OpenAI
+• Bringing the Gemini agent and new admin controls to Google Workspace Business plans — Google Workspace Updates
+• What's new with the Gemini agent — Google Cloud
+• Gemini for Home adding concise responses, more visual Nest Hub answers — 9to5Google
+• OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments — arXiv (Xie et al.)
+• Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku — Anthropic
+• Claude 3.5 Sonnet Can Control Your Computer — TechRepublic
+• Computer-Using Agent — OpenAI
+• OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents — arXiv (Abhyankar, Qi, Zhang)
+• How Benchmarks Mis-Score Computer-Use Agents — arXiv (Dong et al.)
+• cua-speedrun: Standardized Benchmarking of the Speed of Computer-Use Agents — arXiv (Aggarwal et al.)
+• GSA calls on federal emerging tech leaders to form RPA community of practice — GSA
+• 3 things you should know about the federal RPA use case inventory — Digital.gov</description>
+      <itunes:summary>A light news day: Anthropic lets people sign in to plugins and apps with their Claude account, ChatGPT dots get email on the Plus plan, and a one-week-later check on Google's Workspace agent as it opens to Business plans. The lesson explains how computer-use agents see screens and click, why that is slow and error-prone compared with APIs, and where it earns its keep, especially for legacy systems with no API.
+
+In this episode:
+• Sign in to plugins with your Claude account (changelog) — Anthropic
+• Connect plugins with your Claude account — Anthropic
+• Claude changelog — Anthropic
+• Sign in with Claude Is Live in Beta for 22 Plugins — DEV Community
+• Anthropic Launches Sign in With Claude to Hook 22 Plugin Partners — AlphaSignal
+• ChatGPT release notes — OpenAI
+• Bringing the Gemini agent and new admin controls to Google Workspace Business plans — Google Workspace Updates
+• What's new with the Gemini agent — Google Cloud
+• Gemini for Home adding concise responses, more visual Nest Hub answers — 9to5Google
+• OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments — arXiv (Xie et al.)
+• Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku — Anthropic
+• Claude 3.5 Sonnet Can Control Your Computer — TechRepublic
+• Computer-Using Agent — OpenAI
+• OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents — arXiv (Abhyankar, Qi, Zhang)
+• How Benchmarks Mis-Score Computer-Use Agents — arXiv (Dong et al.)
+• cua-speedrun: Standardized Benchmarking of the Speed of Computer-Use Agents — arXiv (Aggarwal et al.)
+• GSA calls on federal emerging tech leaders to form RPA community of practice — GSA
+• 3 things you should know about the federal RPA use case inventory — Digital.gov</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-17-072953.mp3" length="8844218" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-17-072953.mp3#8844218</guid>
+      <pubDate>Thu, 17 Dec 2026 12:39:09 +0000</pubDate>
+      <itunes:duration>11:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Agents: what the word actually means · plus: Gemini for Mac reads your Apple apps, and Siri goes bulk</title>
       <description>Gemini's Mac app can now search and draft from Apple Mail, Messages, Notes, Calendar and Reminders, and its computer use goes free in four countries; iOS twenty-seven point three lets Siri act on up to a thousand items at once. Plus one-week-later checks on Nano Banana three and dot email. Then the lesson: what an agent actually is (model, tools, loop, goal), autonomy as a design choice, why reliability compounds badly over many steps, and what METR's time-horizon trend does and doesn't tell you.
