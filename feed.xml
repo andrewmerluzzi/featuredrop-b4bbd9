@@ -22,7 +22,63 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 17 Dec 2026 12:39:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:18:35 +0000</lastBuildDate>
+    <item>
+      <title>Memory and personalization: where an assistant's memory actually lives · plus: Claude quick write</title>
+      <description>Claude's desktop app can now type your dictation into any app on your computer, and Claude Sheets and Whiteboards leave beta and reach the Free plan. Also shipped: a ChatGPT dot app for Apple Watch, multiple Google accounts in Claude, Mistral 5 previews and Google's Lyria 4. The lesson explains how assistant memory really works: it isn't in the model, it's text put back into the context window, done in one of three ways, each with its own privacy and security trade-offs.
+
+In this episode:
+• Dictate with quick write (changelog) — Anthropic
+• Talk instead of type — Anthropic
+• Quick write help article — Anthropic
+• Claude Sheets is now generally available — Anthropic
+• Get started with Claude Sheets — Anthropic
+• Claude Whiteboards is now generally available — Anthropic
+• Connect multiple Google accounts (beta) — Anthropic
+• ChatGPT release notes — OpenAI
+• Mistral 5 — Mistral AI
+• Lyria 4 — Google
+• Everything That Happened in AI Today, December 18 — The Neuron
+• Memory and new controls for ChatGPT — OpenAI
+• Memory in ChatGPT (help center) — OpenAI
+• Dreaming: Better memory for a more helpful ChatGPT — OpenAI
+• I really don't like ChatGPT's new memory dossier — Simon Willison
+• Comparing the memory implementations of Claude and ChatGPT — Simon Willison
+• Use Claude's chat search and memory to build on previous context — Anthropic
+• Memory tool (Claude Platform docs) — Anthropic
+• Managing context on the Claude Developer Platform — Anthropic
+• ChatGPT macOS flaw could've enabled long-term spyware via memory function — The Hacker News
+• Hacking ChatGPT by planting false memories into its data — Bruce Schneier</description>
+      <itunes:summary>Claude's desktop app can now type your dictation into any app on your computer, and Claude Sheets and Whiteboards leave beta and reach the Free plan. Also shipped: a ChatGPT dot app for Apple Watch, multiple Google accounts in Claude, Mistral 5 previews and Google's Lyria 4. The lesson explains how assistant memory really works: it isn't in the model, it's text put back into the context window, done in one of three ways, each with its own privacy and security trade-offs.
+
+In this episode:
+• Dictate with quick write (changelog) — Anthropic
+• Talk instead of type — Anthropic
+• Quick write help article — Anthropic
+• Claude Sheets is now generally available — Anthropic
+• Get started with Claude Sheets — Anthropic
+• Claude Whiteboards is now generally available — Anthropic
+• Connect multiple Google accounts (beta) — Anthropic
+• ChatGPT release notes — OpenAI
+• Mistral 5 — Mistral AI
+• Lyria 4 — Google
+• Everything That Happened in AI Today, December 18 — The Neuron
+• Memory and new controls for ChatGPT — OpenAI
+• Memory in ChatGPT (help center) — OpenAI
+• Dreaming: Better memory for a more helpful ChatGPT — OpenAI
+• I really don't like ChatGPT's new memory dossier — Simon Willison
+• Comparing the memory implementations of Claude and ChatGPT — Simon Willison
+• Use Claude's chat search and memory to build on previous context — Anthropic
+• Memory tool (Claude Platform docs) — Anthropic
+• Managing context on the Claude Developer Platform — Anthropic
+• ChatGPT macOS flaw could've enabled long-term spyware via memory function — The Hacker News
+• Hacking ChatGPT by planting false memories into its data — Bruce Schneier</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-18-034512.mp3" length="8127334" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-18-034512.mp3#8127334</guid>
+      <pubDate>Fri, 18 Dec 2026 11:18:35 +0000</pubDate>
+      <itunes:duration>11:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Computer-use agents: why clicking is the hard way · plus: Sign in with Claude</title>
       <description>A light news day: Anthropic lets people sign in to plugins and apps with their Claude account, ChatGPT dots get email on the Plus plan, and a one-week-later check on Google's Workspace agent as it opens to Business plans. The lesson explains how computer-use agents see screens and click, why that is slow and error-prone compared with APIs, and where it earns its keep, especially for legacy systems with no API.
