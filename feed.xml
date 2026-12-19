@@ -22,7 +22,61 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 11:18:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:09:09 +0000</lastBuildDate>
+    <item>
+      <title>Fine-tuning vs RAG vs prompting: picking the right tool · plus: live video in ChatGPT Voice</title>
+      <description>ChatGPT Voice moves to GPT-Live-1.2, so Plus and Pro users can point their phone camera or share their screen while they talk. Google's new Gemini Helium is now the default in its agent, and GPT-6.3 Astra gets its one-week check. The lesson covers the three ways to make a model fit your work: prompting, retrieval and fine-tuning. It explains why fine-tuning should usually come last, and why OpenAI shutting down its self-serve fine-tuning this week fits the pattern.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Introducing GPT-Live-1.2 — OpenAI
+• ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model — MacRumors
+• ChatGPT gets full-duplex video with GPT-Live-1.2 — Android Authority
+• ChatGPT Voice Live Video &amp; Screen Share: Setup &amp; Catches — Skimwire
+• Gemini Helium: fast AI for high-volume workloads — Google
+• Google just launched Gemini Helium, and the value math is getting wild — Digital Trends
+• Claude can now translate conversations out loud — Anthropic
+• Saved logins for browser tasks — Anthropic
+• How I AI: GPT-6.3 Astra review — Lenny's Newsletter
+• Dan Shipper on GPT-6.3 Astra — Dan Shipper (Every)
+• Introducing GPT-6.3 Astra — OpenAI
+• Deprecations: update to OpenAI's self-serve fine-tuning — OpenAI
+• Model optimization guide — OpenAI
+• Supervised fine-tuning guide — OpenAI
+• Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs (Ovadia et al., EMNLP 2024) — arXiv / ACL Anthology
+• Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations? (Gekhman et al., EMNLP 2024) — arXiv / ACL Anthology
+• LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., 2021) — arXiv
+• BloombergGPT: A Large Language Model for Finance — arXiv
+• Are ChatGPT and GPT-4 General-Purpose Solvers for Financial Text Analytics? (Li et al., EMNLP 2023 Industry) — arXiv / ACL Anthology</description>
+      <itunes:summary>ChatGPT Voice moves to GPT-Live-1.2, so Plus and Pro users can point their phone camera or share their screen while they talk. Google's new Gemini Helium is now the default in its agent, and GPT-6.3 Astra gets its one-week check. The lesson covers the three ways to make a model fit your work: prompting, retrieval and fine-tuning. It explains why fine-tuning should usually come last, and why OpenAI shutting down its self-serve fine-tuning this week fits the pattern.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Introducing GPT-Live-1.2 — OpenAI
+• ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model — MacRumors
+• ChatGPT gets full-duplex video with GPT-Live-1.2 — Android Authority
+• ChatGPT Voice Live Video &amp; Screen Share: Setup &amp; Catches — Skimwire
+• Gemini Helium: fast AI for high-volume workloads — Google
+• Google just launched Gemini Helium, and the value math is getting wild — Digital Trends
+• Claude can now translate conversations out loud — Anthropic
+• Saved logins for browser tasks — Anthropic
+• How I AI: GPT-6.3 Astra review — Lenny's Newsletter
+• Dan Shipper on GPT-6.3 Astra — Dan Shipper (Every)
+• Introducing GPT-6.3 Astra — OpenAI
+• Deprecations: update to OpenAI's self-serve fine-tuning — OpenAI
+• Model optimization guide — OpenAI
+• Supervised fine-tuning guide — OpenAI
+• Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs (Ovadia et al., EMNLP 2024) — arXiv / ACL Anthology
+• Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations? (Gekhman et al., EMNLP 2024) — arXiv / ACL Anthology
+• LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., 2021) — arXiv
+• BloombergGPT: A Large Language Model for Finance — arXiv
+• Are ChatGPT and GPT-4 General-Purpose Solvers for Financial Text Analytics? (Li et al., EMNLP 2023 Industry) — arXiv / ACL Anthology</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-19-123718.mp3" length="9502205" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-19-123718.mp3#9502205</guid>
+      <pubDate>Sat, 19 Dec 2026 20:09:09 +0000</pubDate>
+      <itunes:duration>12:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Memory and personalization: where an assistant's memory actually lives · plus: Claude quick write</title>
       <description>Claude's desktop app can now type your dictation into any app on your computer, and Claude Sheets and Whiteboards leave beta and reach the Free plan. Also shipped: a ChatGPT dot app for Apple Watch, multiple Google accounts in Claude, Mistral 5 previews and Google's Lyria 4. The lesson explains how assistant memory really works: it isn't in the model, it's text put back into the context window, done in one of three ways, each with its own privacy and security trade-offs.
