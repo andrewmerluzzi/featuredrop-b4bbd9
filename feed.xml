@@ -22,7 +22,65 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 19 Dec 2026 20:09:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:28:04 +0000</lastBuildDate>
+    <item>
+      <title>Evals for your own use: testing whether AI actually works for a task · plus: Immersive Audio Overviews in Gemini Notebook</title>
+      <description>Gemini Notebook adds Immersive Audio Overviews, a beta format with music, sound effects and several speakers, rolling out to everyone eighteen and older. Separately, OpenAI's Skydive computer-use mode arrives on Windows with a free hour a week for Plus and Business Standard through January second. The lesson covers evals: how to build a small test set for a task you actually do, grade it, and compare models, and why organizations deploying AI need evals more than policies.
+
+In this episode:
+• Make learning more engaging with Immersive Audio Overviews in Gemini Notebook — Google
+• More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook — Google Workspace Updates
+• Using Skydive on Mac and Windows — OpenAI
+• Meet Skydive — OpenAI
+• OpenAI launches Skydive to let ChatGPT control computers via live video — The Decoder
+• OpenAI's Skydive feels like the future — Platformer
+• Vibe Check: OpenAI Skydive — Every
+• Gemini Helium is light on cost, heavy on follow-up — Every
+• Market beyond your means (ChatGPT for Marketing) — OpenAI
+• OpenAI launches ChatGPT for Marketing with plugin for HubSpot, Canva and more — CMSWire
+• Skills from MCP servers are now generally available — Anthropic
+• Claude Motion is now generally available — Anthropic
+• NYC's AI chatbot tells businesses to break the law — The Markup
+• Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law — The Markup
+• Navigating the Jagged Technological Frontier (Dell'Acqua et al.) — Harvard Business School / SSRN; Organization Science
+• Your AI Product Needs Evals — Hamel Husain
+• AI Evals: Everything You Need to Know (FAQ) — Hamel Husain
+• Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (Zheng et al., NeurIPS 2023) — arXiv / NeurIPS
+• Who Validates the Validators? (Shankar et al., UIST 2024) — arXiv / ACM UIST
+• Define success criteria and build evaluations — Anthropic
+• Demystifying evals for AI agents — Anthropic
+• Google announces Gemini Helium to replace one-month-old Hydrogen — 9to5Google</description>
+      <itunes:summary>Gemini Notebook adds Immersive Audio Overviews, a beta format with music, sound effects and several speakers, rolling out to everyone eighteen and older. Separately, OpenAI's Skydive computer-use mode arrives on Windows with a free hour a week for Plus and Business Standard through January second. The lesson covers evals: how to build a small test set for a task you actually do, grade it, and compare models, and why organizations deploying AI need evals more than policies.
+
+In this episode:
+• Make learning more engaging with Immersive Audio Overviews in Gemini Notebook — Google
+• More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook — Google Workspace Updates
+• Using Skydive on Mac and Windows — OpenAI
+• Meet Skydive — OpenAI
+• OpenAI launches Skydive to let ChatGPT control computers via live video — The Decoder
+• OpenAI's Skydive feels like the future — Platformer
+• Vibe Check: OpenAI Skydive — Every
+• Gemini Helium is light on cost, heavy on follow-up — Every
+• Market beyond your means (ChatGPT for Marketing) — OpenAI
+• OpenAI launches ChatGPT for Marketing with plugin for HubSpot, Canva and more — CMSWire
+• Skills from MCP servers are now generally available — Anthropic
+• Claude Motion is now generally available — Anthropic
+• NYC's AI chatbot tells businesses to break the law — The Markup
+• Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law — The Markup
+• Navigating the Jagged Technological Frontier (Dell'Acqua et al.) — Harvard Business School / SSRN; Organization Science
+• Your AI Product Needs Evals — Hamel Husain
+• AI Evals: Everything You Need to Know (FAQ) — Hamel Husain
+• Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (Zheng et al., NeurIPS 2023) — arXiv / NeurIPS
+• Who Validates the Validators? (Shankar et al., UIST 2024) — arXiv / ACM UIST
+• Define success criteria and build evaluations — Anthropic
+• Demystifying evals for AI agents — Anthropic
+• Google announces Gemini Helium to replace one-month-old Hydrogen — 9to5Google</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-20-091245.mp3" length="9262431" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-20-091245.mp3#9262431</guid>
+      <pubDate>Sun, 20 Dec 2026 14:28:03 +0000</pubDate>
+      <itunes:duration>12:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Fine-tuning vs RAG vs prompting: picking the right tool · plus: live video in ChatGPT Voice</title>
       <description>ChatGPT Voice moves to GPT-Live-1.2, so Plus and Pro users can point their phone camera or share their screen while they talk. Google's new Gemini Helium is now the default in its agent, and GPT-6.3 Astra gets its one-week check. The lesson covers the three ways to make a model fit your work: prompting, retrieval and fine-tuning. It explains why fine-tuning should usually come last, and why OpenAI shutting down its self-serve fine-tuning this week fits the pattern.
