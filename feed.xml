@@ -22,7 +22,43 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 20 Dec 2026 14:28:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:10:34 +0000</lastBuildDate>
+    <item>
+      <title>Prompt injection: the unsolved security problem of agents · plus: Claude file transfers go GA</title>
+      <description>A quiet weekend for feature news: Claude's connector file transfers leave beta and start reaching the Free plan, and Claude's browser tasks get a secure form for PINs and API keys. Then the lesson: prompt injection, why hidden instructions in web pages and emails can hijack AI agents, Simon Willison's 'lethal trifecta', why the UK's NCSC says it may never be fully fixed, and the structural defenses that actually help.
+
+In this episode:
+• Claude changelog: Transfer files with connectors — Anthropic
+• Claude changelog: You can now enter PINs and API keys in a secure form — Anthropic
+• The lethal trifecta for AI agents: private data, untrusted content, and external communication — Simon Willison
+• Prompt injection is not SQL injection (it may be worse) — UK National Cyber Security Centre
+• Agents Rule of Two: A practical approach to AI agent security — Meta AI
+• New prompt injection papers: Agents Rule of Two and The Attacker Moves Second — Simon Willison
+• Defeating Prompt Injections by Design (CaMeL) — Google DeepMind and ETH Zurich, arXiv
+• CaMeL offers a promising new direction for mitigating prompt injection attacks — Simon Willison
+• The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections — Nasr, Carlini et al., arXiv / USENIX Security 2026
+• Researchers Detail Zero-Click Copilot Exploit 'EchoLeak' — Dark Reading
+• Zero-Click AI Vulnerability Exposes Microsoft 365 Copilot Data Without User Interaction — The Hacker News</description>
+      <itunes:summary>A quiet weekend for feature news: Claude's connector file transfers leave beta and start reaching the Free plan, and Claude's browser tasks get a secure form for PINs and API keys. Then the lesson: prompt injection, why hidden instructions in web pages and emails can hijack AI agents, Simon Willison's 'lethal trifecta', why the UK's NCSC says it may never be fully fixed, and the structural defenses that actually help.
+
+In this episode:
+• Claude changelog: Transfer files with connectors — Anthropic
+• Claude changelog: You can now enter PINs and API keys in a secure form — Anthropic
+• The lethal trifecta for AI agents: private data, untrusted content, and external communication — Simon Willison
+• Prompt injection is not SQL injection (it may be worse) — UK National Cyber Security Centre
+• Agents Rule of Two: A practical approach to AI agent security — Meta AI
+• New prompt injection papers: Agents Rule of Two and The Attacker Moves Second — Simon Willison
+• Defeating Prompt Injections by Design (CaMeL) — Google DeepMind and ETH Zurich, arXiv
+• CaMeL offers a promising new direction for mitigating prompt injection attacks — Simon Willison
+• The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections — Nasr, Carlini et al., arXiv / USENIX Security 2026
+• Researchers Detail Zero-Click Copilot Exploit 'EchoLeak' — Dark Reading
+• Zero-Click AI Vulnerability Exposes Microsoft 365 Copilot Data Without User Interaction — The Hacker News</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-21-000006.mp3" length="6976897" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-21-000006.mp3#6976897</guid>
+      <pubDate>Mon, 21 Dec 2026 05:10:33 +0000</pubDate>
+      <itunes:duration>9:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Evals for your own use: testing whether AI actually works for a task · plus: Immersive Audio Overviews in Gemini Notebook</title>
       <description>Gemini Notebook adds Immersive Audio Overviews, a beta format with music, sound effects and several speakers, rolling out to everyone eighteen and older. Separately, OpenAI's Skydive computer-use mode arrives on Windows with a free hour a week for Plus and Business Standard through January second. The lesson covers evals: how to build a small test set for a task you actually do, grade it, and compare models, and why organizations deploying AI need evals more than policies.
