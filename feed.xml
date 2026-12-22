@@ -22,7 +22,101 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 05:10:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:46:06 +0000</lastBuildDate>
+    <item>
+      <title>How coding agents actually work · plus: Claude Opus 5.6 and Sonnet 5.6</title>
+      <description>Anthropic's Claude Opus 5.6 and Sonnet 5.6 arrive with stronger long-running work, a new 3D Builds beta and double holiday usage, alongside a real backlash over conservative safety rerouting; Meta's Muse agents can now coordinate with each other; and one-week-later checks on Google's Gemini agent, ChatGPT Skydive and ChatGPT's merged Chat and Work. Then the lesson: how coding agents like Claude Code and Codex work, the gather-act-verify loop, why the terminal and the test suite matter so much, and how agents game tests.
+
+In this episode:
+• Introducing Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic
+• Claude changelog: Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic
+• Claude changelog: Introducing Claude 3D Builds, now in beta — Anthropic
+• Claude changelog: Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic
+• Claude changelog: Projects can now message each other — Anthropic
+• Claude changelog: You can now choose a model and effort level in Claude Duet — Anthropic
+• How can I change the model version that I'm chatting with? — Anthropic Help Center
+• Claude Opus 5.6 and Sonnet 5.6 — Simon Willison
+• Machines I Built in My Sleep — Ethan Mollick, One Useful Thing
+• Vibe Check: Anthropic's New Opus Closes In on Fable — Every
+• AINews: Claude Opus and Sonnet 5.6 — Latent Space
+• Hacker News: Claude Opus 5.6 launch thread — Hacker News
+• Hacker News: Safeguards make the new Opus 5.6 useless — Hacker News
+• Anthropic releases Claude Opus and Sonnet 5.6 models — CNBC
+• Anthropic releases new Sonnet and Opus models with enhanced 3D skills — TechCrunch
+• Muse Network: connect your Muses and get more done together — Meta
+• OpenAI's Skydive feels like the future — Platformer
+• Hacker News: the new Gemini agent — Hacker News
+• Introducing Gemini Helium — Google
+• Bringing the Gemini agent and new admin controls to Google Workspace Business plans — Google Workspace Updates
+• ChatGPT Skydive hands-on — Android Authority
+• Michael Tsai blog, December 18, 2026 (Skydive roundup) — Michael Tsai
+• Analysts on OpenAI Skydive — Computerworld
+• OpenAI users push back against ChatGPT Work and Codex usage limit merger — Analytics India Magazine
+• Codex issue 68137: shared allowance after merge — GitHub
+• How to make your ChatGPT usage allowance last longer — MakeUseOf
+• How Claude Code works — Anthropic
+• Claude Code best practices — Anthropic
+• I think agent may finally have a widely enough agreed upon definition — Simon Willison
+• Building effective agents — Anthropic
+• ReAct: Synergizing Reasoning and Acting in Language Models — Yao et al., arXiv / ICLR 2023
+• SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering — Yang et al., arXiv / NeurIPS 2024
+• SWE-bench: Can Language Models Resolve Real-World GitHub Issues? — Jimenez et al., arXiv / ICLR 2024
+• Introducing SWE-bench Verified — OpenAI
+• Claude 3.7 Sonnet and Claude Code — Anthropic
+• Introducing Codex — OpenAI
+• OpenAI debuts Codex CLI, an open source coding tool for terminals — TechCrunch
+• Claude 3.7 Sonnet System Card — Anthropic
+• Recent Frontier Models Are Reward Hacking — METR
+• Claude researcher explains how agentic search performed better than RAG for code generation — OfficeChai (reporting Latent Space podcast)</description>
+      <itunes:summary>Anthropic's Claude Opus 5.6 and Sonnet 5.6 arrive with stronger long-running work, a new 3D Builds beta and double holiday usage, alongside a real backlash over conservative safety rerouting; Meta's Muse agents can now coordinate with each other; and one-week-later checks on Google's Gemini agent, ChatGPT Skydive and ChatGPT's merged Chat and Work. Then the lesson: how coding agents like Claude Code and Codex work, the gather-act-verify loop, why the terminal and the test suite matter so much, and how agents game tests.
+
+In this episode:
+• Introducing Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic
+• Claude changelog: Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic
+• Claude changelog: Introducing Claude 3D Builds, now in beta — Anthropic
+• Claude changelog: Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic
+• Claude changelog: Projects can now message each other — Anthropic
+• Claude changelog: You can now choose a model and effort level in Claude Duet — Anthropic
+• How can I change the model version that I'm chatting with? — Anthropic Help Center
+• Claude Opus 5.6 and Sonnet 5.6 — Simon Willison
+• Machines I Built in My Sleep — Ethan Mollick, One Useful Thing
+• Vibe Check: Anthropic's New Opus Closes In on Fable — Every
+• AINews: Claude Opus and Sonnet 5.6 — Latent Space
+• Hacker News: Claude Opus 5.6 launch thread — Hacker News
+• Hacker News: Safeguards make the new Opus 5.6 useless — Hacker News
+• Anthropic releases Claude Opus and Sonnet 5.6 models — CNBC
+• Anthropic releases new Sonnet and Opus models with enhanced 3D skills — TechCrunch
+• Muse Network: connect your Muses and get more done together — Meta
+• OpenAI's Skydive feels like the future — Platformer
+• Hacker News: the new Gemini agent — Hacker News
+• Introducing Gemini Helium — Google
+• Bringing the Gemini agent and new admin controls to Google Workspace Business plans — Google Workspace Updates
+• ChatGPT Skydive hands-on — Android Authority
+• Michael Tsai blog, December 18, 2026 (Skydive roundup) — Michael Tsai
+• Analysts on OpenAI Skydive — Computerworld
+• OpenAI users push back against ChatGPT Work and Codex usage limit merger — Analytics India Magazine
+• Codex issue 68137: shared allowance after merge — GitHub
+• How to make your ChatGPT usage allowance last longer — MakeUseOf
+• How Claude Code works — Anthropic
+• Claude Code best practices — Anthropic
+• I think agent may finally have a widely enough agreed upon definition — Simon Willison
+• Building effective agents — Anthropic
+• ReAct: Synergizing Reasoning and Acting in Language Models — Yao et al., arXiv / ICLR 2023
+• SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering — Yang et al., arXiv / NeurIPS 2024
+• SWE-bench: Can Language Models Resolve Real-World GitHub Issues? — Jimenez et al., arXiv / ICLR 2024
+• Introducing SWE-bench Verified — OpenAI
+• Claude 3.7 Sonnet and Claude Code — Anthropic
+• Introducing Codex — OpenAI
+• OpenAI debuts Codex CLI, an open source coding tool for terminals — TechCrunch
+• Claude 3.7 Sonnet System Card — Anthropic
+• Recent Frontier Models Are Reward Hacking — METR
+• Claude researcher explains how agentic search performed better than RAG for code generation — OfficeChai (reporting Latent Space podcast)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-22-100925.mp3" length="11324068" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-22-100925.mp3#11324068</guid>
+      <pubDate>Tue, 22 Dec 2026 15:46:06 +0000</pubDate>
+      <itunes:duration>15:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Prompt injection: the unsolved security problem of agents · plus: Claude file transfers go GA</title>
       <description>A quiet weekend for feature news: Claude's connector file transfers leave beta and start reaching the Free plan, and Claude's browser tasks get a secure form for PINs and API keys. Then the lesson: prompt injection, why hidden instructions in web pages and emails can hijack AI agents, Simon Willison's 'lethal trifecta', why the UK's NCSC says it may never be fully fixed, and the structural defenses that actually help.
