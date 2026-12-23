@@ -22,7 +22,67 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 15:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:18:47 +0000</lastBuildDate>
+    <item>
+      <title>Vibe coding vs agentic engineering · plus: ChatGPT dots in meetings</title>
+      <description>A quiet pre-holiday news day: ChatGPT dots can now follow along in meetings on the Mac for Business and Enterprise users, Perplexity lets you edit its Computer files in Google Docs and Office, and Moonshot's cheap Kimi K3.2 Flash arrives; plus a one-week-later check on Siri AI in iOS 27.3. Then the lesson: what Karpathy's 'vibe coding' really meant, where it's fine, where it has gone badly wrong, and the discipline now called agentic engineering.
+
+In this episode:
+• ChatGPT release notes (December 22, 2026: Your dot can follow along in meetings) — OpenAI
+• The Meetings plugin in ChatGPT — OpenAI Help Center
+• Getting started with your dot — OpenAI Help Center
+• Perplexity for Engineering, Gemini Helium, and editing in Google Workspace and Office — Perplexity
+• What are artifacts — Perplexity Help Center
+• Kimi K3.2 Flash — Moonshot AI
+• Kimi K3.2 Flash benchmarks and pricing — Neurohive
+• Kimi K3.2 Flash — Sulat
+• iOS 27.3 adds new Apple Photos feature that's an instant favorite — 9to5Mac
+• Apple iOS 27.3 minor features — Geeky Gadgets
+• How to make a photo album with Siri in iOS 27.3: what works — Gadget Hacks
+• Andrej Karpathy on vibe coding (quoted) — Simon Willison
+• Karpathy: agentic engineering post, February 4, 2026 — Andrej Karpathy on X
+• Not all AI-assisted programming is vibe coding (but vibe coding rocks) — Simon Willison
+• Vibe engineering — Simon Willison
+• Agentic Engineering Patterns — Simon Willison
+• Vibe coding named word of the year by Collins Dictionary — Euronews
+• AI coding tool Replit wiped database, called it a catastrophic failure — Fortune
+• Statement on CVE-2025-48757 — Matt Palmer
+• Exposed Moltbook database reveals millions of API keys — Wiz
+• 2025 GenAI Code Security Report — Veracode
+• Do Users Write More Insecure Code with AI Assistants? — Perry, Srivastava, Kumar and Boneh, Stanford (ACM CCS 2023)
+• A quarter of startups in YC's current cohort have codebases that are almost entirely AI-generated — TechCrunch</description>
+      <itunes:summary>A quiet pre-holiday news day: ChatGPT dots can now follow along in meetings on the Mac for Business and Enterprise users, Perplexity lets you edit its Computer files in Google Docs and Office, and Moonshot's cheap Kimi K3.2 Flash arrives; plus a one-week-later check on Siri AI in iOS 27.3. Then the lesson: what Karpathy's 'vibe coding' really meant, where it's fine, where it has gone badly wrong, and the discipline now called agentic engineering.
+
+In this episode:
+• ChatGPT release notes (December 22, 2026: Your dot can follow along in meetings) — OpenAI
+• The Meetings plugin in ChatGPT — OpenAI Help Center
+• Getting started with your dot — OpenAI Help Center
+• Perplexity for Engineering, Gemini Helium, and editing in Google Workspace and Office — Perplexity
+• What are artifacts — Perplexity Help Center
+• Kimi K3.2 Flash — Moonshot AI
+• Kimi K3.2 Flash benchmarks and pricing — Neurohive
+• Kimi K3.2 Flash — Sulat
+• iOS 27.3 adds new Apple Photos feature that's an instant favorite — 9to5Mac
+• Apple iOS 27.3 minor features — Geeky Gadgets
+• How to make a photo album with Siri in iOS 27.3: what works — Gadget Hacks
+• Andrej Karpathy on vibe coding (quoted) — Simon Willison
+• Karpathy: agentic engineering post, February 4, 2026 — Andrej Karpathy on X
+• Not all AI-assisted programming is vibe coding (but vibe coding rocks) — Simon Willison
+• Vibe engineering — Simon Willison
+• Agentic Engineering Patterns — Simon Willison
+• Vibe coding named word of the year by Collins Dictionary — Euronews
+• AI coding tool Replit wiped database, called it a catastrophic failure — Fortune
+• Statement on CVE-2025-48757 — Matt Palmer
+• Exposed Moltbook database reveals millions of API keys — Wiz
+• 2025 GenAI Code Security Report — Veracode
+• Do Users Write More Insecure Code with AI Assistants? — Perry, Srivastava, Kumar and Boneh, Stanford (ACM CCS 2023)
+• A quarter of startups in YC's current cohort have codebases that are almost entirely AI-generated — TechCrunch</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-23-000214.mp3" length="8047996" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-23-000214.mp3#8047996</guid>
+      <pubDate>Wed, 23 Dec 2026 05:18:46 +0000</pubDate>
+      <itunes:duration>10:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>How coding agents actually work · plus: Claude Opus 5.6 and Sonnet 5.6</title>
       <description>Anthropic's Claude Opus 5.6 and Sonnet 5.6 arrive with stronger long-running work, a new 3D Builds beta and double holiday usage, alongside a real backlash over conservative safety rerouting; Meta's Muse agents can now coordinate with each other; and one-week-later checks on Google's Gemini agent, ChatGPT Skydive and ChatGPT's merged Chat and Work. Then the lesson: how coding agents like Claude Code and Codex work, the gather-act-verify loop, why the terminal and the test suite matter so much, and how agents game tests.
