@@ -22,7 +22,57 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 23 Dec 2026 05:18:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:15:41 +0000</lastBuildDate>
+    <item>
+      <title>The evidence on developer productivity · plus: sound generation in ChatGPT</title>
+      <description>Christmas Eve edition: ChatGPT and Codex can now generate and layer sound effects, ambience, instrumental music and speech for your projects on paid plans, and Gemini on Android gets a beta Google Messages connector that can search your texts; plus a one-week check on Sign in with Claude. Then the lesson: what the randomized trials, field experiments, METR's studies and the DORA reports actually say about whether AI makes developers faster.
+
+In this episode:
+• ChatGPT release notes (December 23, 2026: Add sound to your projects in ChatGPT and Codex) — OpenAI
+• Generating sound in ChatGPT and Codex — OpenAI Help Center
+• OpenAI Developers announcement of improved sound generation — OpenAI Developers on X
+• OpenAI drops audio generation into ChatGPT, turning text into stereo sound — AlphaSignal
+• Use the Google Messages connected app in Gemini (Android beta) — Google
+• Gemini integration with Google Messages on Android — 9to5Google
+• Gemini's new Google Messages integration can search and summarize your texts — Android Authority
+• Claude Platform release notes (December 22, 2026: Resumable Messages beta) — Anthropic
+• How I added Sign in with Claude to my app (and how you can too) — Daniel Avila on Medium
+• Sign in with Claude: Anthropic's new login, explained — CellCog
+• Anthropic lets users access 22 outside services with their Claude account — Superpower Daily
+• The Impact of AI on Developer Productivity: Evidence from GitHub Copilot — Peng, Kalliamvakou, Cihon and Demirer (arXiv)
+• The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers — Cui, Demirer, Jaffe, Musolff, Peng and Salz (Management Science)
+• Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity — METR
+• We are changing our developer productivity experiment design — METR
+• Measuring the self-reported impact of early-2026 AI on technical worker productivity — METR
+• 2025 State of AI-assisted Software Development — Google Cloud DORA
+• DORA 2025: faster, but are we any better? — DevOps.com</description>
+      <itunes:summary>Christmas Eve edition: ChatGPT and Codex can now generate and layer sound effects, ambience, instrumental music and speech for your projects on paid plans, and Gemini on Android gets a beta Google Messages connector that can search your texts; plus a one-week check on Sign in with Claude. Then the lesson: what the randomized trials, field experiments, METR's studies and the DORA reports actually say about whether AI makes developers faster.
+
+In this episode:
+• ChatGPT release notes (December 23, 2026: Add sound to your projects in ChatGPT and Codex) — OpenAI
+• Generating sound in ChatGPT and Codex — OpenAI Help Center
+• OpenAI Developers announcement of improved sound generation — OpenAI Developers on X
+• OpenAI drops audio generation into ChatGPT, turning text into stereo sound — AlphaSignal
+• Use the Google Messages connected app in Gemini (Android beta) — Google
+• Gemini integration with Google Messages on Android — 9to5Google
+• Gemini's new Google Messages integration can search and summarize your texts — Android Authority
+• Claude Platform release notes (December 22, 2026: Resumable Messages beta) — Anthropic
+• How I added Sign in with Claude to my app (and how you can too) — Daniel Avila on Medium
+• Sign in with Claude: Anthropic's new login, explained — CellCog
+• Anthropic lets users access 22 outside services with their Claude account — Superpower Daily
+• The Impact of AI on Developer Productivity: Evidence from GitHub Copilot — Peng, Kalliamvakou, Cihon and Demirer (arXiv)
+• The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers — Cui, Demirer, Jaffe, Musolff, Peng and Salz (Management Science)
+• Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity — METR
+• We are changing our developer productivity experiment design — METR
+• Measuring the self-reported impact of early-2026 AI on technical worker productivity — METR
+• 2025 State of AI-assisted Software Development — Google Cloud DORA
+• DORA 2025: faster, but are we any better? — DevOps.com</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-24-000007.mp3" length="9649518" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-24-000007.mp3#9649518</guid>
+      <pubDate>Thu, 24 Dec 2026 05:15:40 +0000</pubDate>
+      <itunes:duration>13:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Vibe coding vs agentic engineering · plus: ChatGPT dots in meetings</title>
       <description>A quiet pre-holiday news day: ChatGPT dots can now follow along in meetings on the Mac for Business and Enterprise users, Perplexity lets you edit its Computer files in Google Docs and Office, and Moonshot's cheap Kimi K3.2 Flash arrives; plus a one-week-later check on Siri AI in iOS 27.3. Then the lesson: what Karpathy's 'vibe coding' really meant, where it's fine, where it has gone badly wrong, and the discipline now called agentic engineering.
