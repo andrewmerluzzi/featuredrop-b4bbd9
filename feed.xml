@@ -22,7 +22,53 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 05:15:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:14:01 +0000</lastBuildDate>
+    <item>
+      <title>Is AI-written code worse? Quality and security evidence</title>
+      <description>Christmas Day edition: no new feature news worth your time, plus a one-week check on Claude's quick write dictation. Then the lesson: what benchmarks, experiments and field data say about the security and quality of AI-written code, from vulnerable code and invented software packages to swelling review queues, and how careful teams manage the risk.
+
+In this episode:
+• How to dictate and edit text in other apps with Claude Quick Write — Flavio Copes
+• Claude gets quick write, letting users dictate directly into almost any desktop app — Digital Trends
+• Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions — Pearce, Ahmad, Tan, Dolan-Gavitt and Karri (IEEE S&amp;P 2022)
+• Do Users Write More Insecure Code with AI Assistants? — Perry, Srivastava, Kumar and Boneh, Stanford (ACM CCS 2023)
+• 2025 GenAI Code Security Report — Veracode
+• 2026 GenAI Code Security Report: AI risk — Veracode
+• We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs — Spracklen et al. (USENIX Security 2025)
+• AI Copilot Code Quality: 2025 Look Back at 12 Months of Data — GitClear
+• Announcing the 2024 DORA report — Google Cloud DORA
+• Announcing the 2025 DORA report — Google Cloud DORA
+• The AI Productivity Paradox Report 2025 — Faros AI
+• State of AI vs Human Code Generation report — CodeRabbit
+• Echoes of AI: Investigating the Downstream Effects of AI Assistants on Software Maintainability — Borg et al. (Empirical Software Engineering)
+• Does GitHub Copilot improve code quality? Here's what the data says — GitHub
+• Security-Focused Guide for AI Code Assistant Instructions — OpenSSF
+• The vibe coding spectrum: an approach to AI-assisted software development — UK National Cyber Security Centre</description>
+      <itunes:summary>Christmas Day edition: no new feature news worth your time, plus a one-week check on Claude's quick write dictation. Then the lesson: what benchmarks, experiments and field data say about the security and quality of AI-written code, from vulnerable code and invented software packages to swelling review queues, and how careful teams manage the risk.
+
+In this episode:
+• How to dictate and edit text in other apps with Claude Quick Write — Flavio Copes
+• Claude gets quick write, letting users dictate directly into almost any desktop app — Digital Trends
+• Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions — Pearce, Ahmad, Tan, Dolan-Gavitt and Karri (IEEE S&amp;P 2022)
+• Do Users Write More Insecure Code with AI Assistants? — Perry, Srivastava, Kumar and Boneh, Stanford (ACM CCS 2023)
+• 2025 GenAI Code Security Report — Veracode
+• 2026 GenAI Code Security Report: AI risk — Veracode
+• We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs — Spracklen et al. (USENIX Security 2025)
+• AI Copilot Code Quality: 2025 Look Back at 12 Months of Data — GitClear
+• Announcing the 2024 DORA report — Google Cloud DORA
+• Announcing the 2025 DORA report — Google Cloud DORA
+• The AI Productivity Paradox Report 2025 — Faros AI
+• State of AI vs Human Code Generation report — CodeRabbit
+• Echoes of AI: Investigating the Downstream Effects of AI Assistants on Software Maintainability — Borg et al. (Empirical Software Engineering)
+• Does GitHub Copilot improve code quality? Here's what the data says — GitHub
+• Security-Focused Guide for AI Code Assistant Instructions — OpenSSF
+• The vibe coding spectrum: an approach to AI-assisted software development — UK National Cyber Security Centre</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-25-000007.mp3" length="6587216" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-25-000007.mp3#6587216</guid>
+      <pubDate>Fri, 25 Dec 2026 05:14:01 +0000</pubDate>
+      <itunes:duration>8:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The evidence on developer productivity · plus: sound generation in ChatGPT</title>
       <description>Christmas Eve edition: ChatGPT and Codex can now generate and layer sound effects, ambience, instrumental music and speech for your projects on paid plans, and Gemini on Android gets a beta Google Messages connector that can search your texts; plus a one-week check on Sign in with Claude. Then the lesson: what the randomized trials, field experiments, METR's studies and the DORA reports actually say about whether AI makes developers faster.
