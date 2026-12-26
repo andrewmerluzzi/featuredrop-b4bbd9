@@ -22,7 +22,51 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 25 Dec 2026 05:14:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:58:08 +0000</lastBuildDate>
+    <item>
+      <title>Specs are the new code: requirements matter more than ever · plus: one week with GPT-Live and Gemini Helium</title>
+      <description>A quiet post-Christmas news day, so two one-week check-ins: how ChatGPT's live-video voice model and Google's cheap Gemini Helium model are holding up with careful testers. Then the lesson: why, when code gets cheap, the specification becomes the valuable artifact, what a good spec looks like now, and what that means for government technology procurement.
+
+In this episode:
+• GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time — The Decoder
+• OpenAI GPT-Live-1.2 with live video, tested against 1.1 — Sulat AI &amp; Tech News
+• GPT-Live-1.2 Review: Is ChatGPT's Live Video Ready? — AI Tools Review
+• Mini-Vibe Check: Gemini Helium Is Light on Cost, Heavy on Follow-up — Every
+• Gemini Helium Hands-On Review: Ties Opus 5.5 on AA Index, But Underperforms Hydrogen in Practice — KongchangAI
+• No Silver Bullet: Essence and Accidents of Software Engineering — Frederick P. Brooks Jr. (IEEE Computer, 1987)
+• Introducing SWE-bench Verified — OpenAI
+• Specifications Are the New Code (Sean Grove) — AI Engineer World's Fair 2025
+• Spec-driven development with AI: Get started with a new open source toolkit — GitHub
+• Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl — Birgitta Böckeler, martinfowler.com
+• Claude Code best practices — Anthropic
+• Healthcare.gov: Ineffective Planning and Oversight Practices Underscore the Need for Improved Contract Management (GAO-14-694) — U.S. Government Accountability Office
+• Healthcare.gov: CMS Has Taken Steps to Address Problems, but Needs to Further Implement Systems Development Best Practices (GAO-15-238) — U.S. Government Accountability Office
+• A revised and expanded guide for derisking government technology projects — GSA / 18F
+• Antipatterns in agile contracting — 18F</description>
+      <itunes:summary>A quiet post-Christmas news day, so two one-week check-ins: how ChatGPT's live-video voice model and Google's cheap Gemini Helium model are holding up with careful testers. Then the lesson: why, when code gets cheap, the specification becomes the valuable artifact, what a good spec looks like now, and what that means for government technology procurement.
+
+In this episode:
+• GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time — The Decoder
+• OpenAI GPT-Live-1.2 with live video, tested against 1.1 — Sulat AI &amp; Tech News
+• GPT-Live-1.2 Review: Is ChatGPT's Live Video Ready? — AI Tools Review
+• Mini-Vibe Check: Gemini Helium Is Light on Cost, Heavy on Follow-up — Every
+• Gemini Helium Hands-On Review: Ties Opus 5.5 on AA Index, But Underperforms Hydrogen in Practice — KongchangAI
+• No Silver Bullet: Essence and Accidents of Software Engineering — Frederick P. Brooks Jr. (IEEE Computer, 1987)
+• Introducing SWE-bench Verified — OpenAI
+• Specifications Are the New Code (Sean Grove) — AI Engineer World's Fair 2025
+• Spec-driven development with AI: Get started with a new open source toolkit — GitHub
+• Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl — Birgitta Böckeler, martinfowler.com
+• Claude Code best practices — Anthropic
+• Healthcare.gov: Ineffective Planning and Oversight Practices Underscore the Need for Improved Contract Management (GAO-14-694) — U.S. Government Accountability Office
+• Healthcare.gov: CMS Has Taken Steps to Address Problems, but Needs to Further Implement Systems Development Best Practices (GAO-15-238) — U.S. Government Accountability Office
+• A revised and expanded guide for derisking government technology projects — GSA / 18F
+• Antipatterns in agile contracting — 18F</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-26-082340.mp3" length="6930204" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-26-082340.mp3#6930204</guid>
+      <pubDate>Sat, 26 Dec 2026 22:58:07 +0000</pubDate>
+      <itunes:duration>9:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Is AI-written code worse? Quality and security evidence</title>
       <description>Christmas Day edition: no new feature news worth your time, plus a one-week check on Claude's quick write dictation. Then the lesson: what benchmarks, experiments and field data say about the security and quality of AI-written code, from vulnerable code and invented software packages to swelling review queues, and how careful teams manage the risk.
