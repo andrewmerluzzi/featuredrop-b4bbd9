@@ -22,7 +22,41 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 26 Dec 2026 22:58:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:59:12 +0000</lastBuildDate>
+    <item>
+      <title>What software skills matter now</title>
+      <description>A quiet holiday week for AI features, so today is all lesson. When AI writes much of the code, which software skills still matter? We look at specification, reading and debugging code, architecture and product judgment, the payroll and résumé evidence that entry-level hiring is shrinking in AI-exposed jobs, a randomized trial on how AI help affects learning, and what all that means for the debate about learning to code.
+
+In this episode:
+• Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence (August 2026 update) — Stanford Digital Economy Lab
+• Canaries in the Coal Mine? (August 2026 paper) — Stanford Digital Economy Lab
+• Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Résumé and Job Posting Data — Hosseini and Lichtinger, Harvard University (SSRN)
+• Evaluating the Impact of AI on the Labor Market: Current State of Affairs — The Budget Lab at Yale
+• New data show no AI jobs apocalypse, for now — Brookings
+• How AI assistance impacts the formation of coding skills — Anthropic
+• How AI Impacts Skill Formation (preprint) — arXiv (Shen and Tamkin)
+• The Labor Market for Recent College Graduates — Federal Reserve Bank of New York
+• Claude Platform release notes — Anthropic
+• OpenAI brings back Santa voice mode to ChatGPT for 2026 — Android Headlines</description>
+      <itunes:summary>A quiet holiday week for AI features, so today is all lesson. When AI writes much of the code, which software skills still matter? We look at specification, reading and debugging code, architecture and product judgment, the payroll and résumé evidence that entry-level hiring is shrinking in AI-exposed jobs, a randomized trial on how AI help affects learning, and what all that means for the debate about learning to code.
+
+In this episode:
+• Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence (August 2026 update) — Stanford Digital Economy Lab
+• Canaries in the Coal Mine? (August 2026 paper) — Stanford Digital Economy Lab
+• Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Résumé and Job Posting Data — Hosseini and Lichtinger, Harvard University (SSRN)
+• Evaluating the Impact of AI on the Labor Market: Current State of Affairs — The Budget Lab at Yale
+• New data show no AI jobs apocalypse, for now — Brookings
+• How AI assistance impacts the formation of coding skills — Anthropic
+• How AI Impacts Skill Formation (preprint) — arXiv (Shen and Tamkin)
+• The Labor Market for Recent College Graduates — Federal Reserve Bank of New York
+• Claude Platform release notes — Anthropic
+• OpenAI brings back Santa voice mode to ChatGPT for 2026 — Android Headlines</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-28-123411.mp3" length="6631079" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-28-123411.mp3#6631079</guid>
+      <pubDate>Mon, 28 Dec 2026 18:59:11 +0000</pubDate>
+      <itunes:duration>8:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Specs are the new code: requirements matter more than ever · plus: one week with GPT-Live and Gemini Helium</title>
       <description>A quiet post-Christmas news day, so two one-week check-ins: how ChatGPT's live-video voice model and Google's cheap Gemini Helium model are holding up with careful testers. Then the lesson: why, when code gets cheap, the specification becomes the valuable artifact, what a good spec looks like now, and what that means for government technology procurement.
