@@ -22,7 +22,61 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 18:59:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:37:21 +0000</lastBuildDate>
+    <item>
+      <title>Who's actually using AI? Reading the adoption numbers · plus: Opus 5.6, one week later</title>
+      <description>No new features worth your time this holiday week, but a one-week-later check on Claude Opus 5.6: reviewers still rate it highly, while users report invented rules, refusals and silent edits. The lesson starts a new unit on evidence and asks why serious surveys put AI adoption anywhere from five to sixty percent, covering Census, Pew, the St. Louis Fed tracker, Gallup, Ramp, and the usage studies from Anthropic and OpenAI.
+
+In this episode:
+• Claude Opus 5.6 Is Capable But Troubled — Zvi Mowshowitz, Don't Worry About the Vase
+• Claude Opus 5.6 invents rules that nobody asked for, users say — The Next Web
+• Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you — Simon Willison
+• Monitoring AI Adoption in the U.S. Economy — Federal Reserve Board (FEDS Notes)
+• BTOS AI Question Wording Updates — US Census Bureau
+• AI use among businesses (May 2026) — US Census Bureau
+• CES-WP-26-25: AI use in US firms (Bonney et al.) — US Census Bureau Center for Economic Studies
+• Measuring AI Adoption by Firms: How You Ask Matters — Federal Reserve Bank of St. Louis
+• The Rapid Adoption of Generative AI (NBER Working Paper 32966) — NBER (Bick, Blandin, Deming)
+• Real-Time Population Survey: generative AI use at work — FRED, Federal Reserve Bank of St. Louis
+• Americans and AI 2026: chatbots, smart devices and views on impact — Pew Research Center
+• About 1 in 5 US workers now use AI in their job — Pew Research Center
+• Artificial Intelligence indicator — Gallup
+• Ramp AI Index — Ramp
+• Anthropic Economic Index report, January 2026 — Anthropic
+• Anthropic Economic Index report, September 2025 — Anthropic
+• How People Use ChatGPT (NBER Working Paper 34255) — NBER (Chatterji, Cunningham, Deming, Hitzig, Ong, Shan, Wadman)
+• ChatGPT reaches 900M weekly active users — TechCrunch
+• The continued state of global AI diffusion in 2026 — Microsoft
+• OMB federal AI use cases 2025 — ExecutiveGov</description>
+      <itunes:summary>No new features worth your time this holiday week, but a one-week-later check on Claude Opus 5.6: reviewers still rate it highly, while users report invented rules, refusals and silent edits. The lesson starts a new unit on evidence and asks why serious surveys put AI adoption anywhere from five to sixty percent, covering Census, Pew, the St. Louis Fed tracker, Gallup, Ramp, and the usage studies from Anthropic and OpenAI.
+
+In this episode:
+• Claude Opus 5.6 Is Capable But Troubled — Zvi Mowshowitz, Don't Worry About the Vase
+• Claude Opus 5.6 invents rules that nobody asked for, users say — The Next Web
+• Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you — Simon Willison
+• Monitoring AI Adoption in the U.S. Economy — Federal Reserve Board (FEDS Notes)
+• BTOS AI Question Wording Updates — US Census Bureau
+• AI use among businesses (May 2026) — US Census Bureau
+• CES-WP-26-25: AI use in US firms (Bonney et al.) — US Census Bureau Center for Economic Studies
+• Measuring AI Adoption by Firms: How You Ask Matters — Federal Reserve Bank of St. Louis
+• The Rapid Adoption of Generative AI (NBER Working Paper 32966) — NBER (Bick, Blandin, Deming)
+• Real-Time Population Survey: generative AI use at work — FRED, Federal Reserve Bank of St. Louis
+• Americans and AI 2026: chatbots, smart devices and views on impact — Pew Research Center
+• About 1 in 5 US workers now use AI in their job — Pew Research Center
+• Artificial Intelligence indicator — Gallup
+• Ramp AI Index — Ramp
+• Anthropic Economic Index report, January 2026 — Anthropic
+• Anthropic Economic Index report, September 2025 — Anthropic
+• How People Use ChatGPT (NBER Working Paper 34255) — NBER (Chatterji, Cunningham, Deming, Hitzig, Ong, Shan, Wadman)
+• ChatGPT reaches 900M weekly active users — TechCrunch
+• The continued state of global AI diffusion in 2026 — Microsoft
+• OMB federal AI use cases 2025 — ExecutiveGov</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-29-002628.mp3" length="6496969" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-29-002628.mp3#6496969</guid>
+      <pubDate>Tue, 29 Dec 2026 05:37:20 +0000</pubDate>
+      <itunes:duration>8:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>What software skills matter now</title>
       <description>A quiet holiday week for AI features, so today is all lesson. When AI writes much of the code, which software skills still matter? We look at specification, reading and debugging code, architecture and product judgment, the payroll and résumé evidence that entry-level hiring is shrinking in AI-exposed jobs, a randomized trial on how AI help affects learning, and what all that means for the debate about learning to code.
