@@ -22,7 +22,43 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 29 Dec 2026 05:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:47:36 +0000</lastBuildDate>
+    <item>
+      <title>The landmark productivity experiments</title>
+      <description>A quiet holiday week with no feature news worth your time, so today is all lesson. We look at the experiments behind the big AI productivity claims: the customer-support study by Brynjolfsson, Li and Raymond, Noy and Zhang's writing experiment, the BCG 'jagged frontier' trial, and two randomized studies of law students. We cover who gains most, where AI made people worse, and why none of these numbers measures the whole economy.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini release notes — Google
+• Generative AI at Work (NBER Working Paper 31161) — NBER (Brynjolfsson, Li, Raymond)
+• Generative AI at Work (Quarterly Journal of Economics, 2025) — Quarterly Journal of Economics
+• Experimental evidence on the productivity effects of generative artificial intelligence — Science (Noy and Zhang)
+• Study finds ChatGPT boosts worker productivity for some writing tasks — MIT News
+• Navigating the Jagged Technological Frontier (HBS Working Paper 24-013) — Harvard Business School (Dell'Acqua, Mollick et al.)
+• Centaurs and Cyborgs on the Jagged Frontier — Ethan Mollick, One Useful Thing
+• Lawyering in the Age of Artificial Intelligence — Minnesota Law Review (Choi, Monahan, Schwarcz)
+• AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice — Schwarcz, Manning, Barry, Cleveland, Prescott, Rich</description>
+      <itunes:summary>A quiet holiday week with no feature news worth your time, so today is all lesson. We look at the experiments behind the big AI productivity claims: the customer-support study by Brynjolfsson, Li and Raymond, Noy and Zhang's writing experiment, the BCG 'jagged frontier' trial, and two randomized studies of law students. We cover who gains most, where AI made people worse, and why none of these numbers measures the whole economy.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini release notes — Google
+• Generative AI at Work (NBER Working Paper 31161) — NBER (Brynjolfsson, Li, Raymond)
+• Generative AI at Work (Quarterly Journal of Economics, 2025) — Quarterly Journal of Economics
+• Experimental evidence on the productivity effects of generative artificial intelligence — Science (Noy and Zhang)
+• Study finds ChatGPT boosts worker productivity for some writing tasks — MIT News
+• Navigating the Jagged Technological Frontier (HBS Working Paper 24-013) — Harvard Business School (Dell'Acqua, Mollick et al.)
+• Centaurs and Cyborgs on the Jagged Frontier — Ethan Mollick, One Useful Thing
+• Lawyering in the Age of Artificial Intelligence — Minnesota Law Review (Choi, Monahan, Schwarcz)
+• AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice — Schwarcz, Manning, Barry, Cleveland, Prescott, Rich</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-30-084906.mp3" length="6850826" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-30-084906.mp3#6850826</guid>
+      <pubDate>Wed, 30 Dec 2026 20:47:36 +0000</pubDate>
+      <itunes:duration>9:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Who's actually using AI? Reading the adoption numbers · plus: Opus 5.6, one week later</title>
       <description>No new features worth your time this holiday week, but a one-week-later check on Claude Opus 5.6: reviewers still rate it highly, while users report invented rules, refusals and silent edits. The lesson starts a new unit on evidence and asks why serious surveys put AI adoption anywhere from five to sixty percent, covering Census, Pew, the St. Louis Fed tracker, Gallup, Ramp, and the usage studies from Anthropic and OpenAI.
