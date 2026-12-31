@@ -22,7 +22,47 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 30 Dec 2026 20:47:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:25:59 +0000</lastBuildDate>
+    <item>
+      <title>Macro estimates: why economists disagree tenfold on what AI does for the economy</title>
+      <description>Another quiet holiday stretch with no feature news worth your time, so it's all lesson today. We unpack why serious economists' estimates of AI's economic impact range from Daron Acemoglu's roughly two thirds of a percent of extra productivity over a decade to Goldman Sachs's one and a half points a year, using the one simple formula they share. We also cover Aghion and Bunel, the Penn Wharton Budget Model, Goldman's later timing revision, and the level-versus-growth-rate mix-up behind a lot of bad headlines.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini release notes — Google
+• Google Workspace Updates — Google
+• Perplexity changelog — Perplexity
+• The Simple Macroeconomics of AI (NBER Working Paper 32487) — NBER (Daron Acemoglu)
+• The Simple Macroeconomics of AI (May 2024 draft, PDF) — MIT Economics (Daron Acemoglu)
+• Generative AI could raise global GDP by 7% — Goldman Sachs Research
+• AI may start to boost US GDP in 2027 — Goldman Sachs Research
+• Generative AI could hit 300 million jobs, Goldman Sachs says — Yahoo News
+• AI and Growth: Where Do We Stand? — Philippe Aghion and Simon Bunel (via Federal Reserve Bank of San Francisco)
+• The Projected Impact of Generative AI on Future Productivity Growth — Penn Wharton Budget Model
+• Scenarios for the Transition to AGI (NBER Working Paper 32255) — NBER (Anton Korinek and Donghyun Suh)</description>
+      <itunes:summary>Another quiet holiday stretch with no feature news worth your time, so it's all lesson today. We unpack why serious economists' estimates of AI's economic impact range from Daron Acemoglu's roughly two thirds of a percent of extra productivity over a decade to Goldman Sachs's one and a half points a year, using the one simple formula they share. We also cover Aghion and Bunel, the Penn Wharton Budget Model, Goldman's later timing revision, and the level-versus-growth-rate mix-up behind a lot of bad headlines.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini release notes — Google
+• Google Workspace Updates — Google
+• Perplexity changelog — Perplexity
+• The Simple Macroeconomics of AI (NBER Working Paper 32487) — NBER (Daron Acemoglu)
+• The Simple Macroeconomics of AI (May 2024 draft, PDF) — MIT Economics (Daron Acemoglu)
+• Generative AI could raise global GDP by 7% — Goldman Sachs Research
+• AI may start to boost US GDP in 2027 — Goldman Sachs Research
+• Generative AI could hit 300 million jobs, Goldman Sachs says — Yahoo News
+• AI and Growth: Where Do We Stand? — Philippe Aghion and Simon Bunel (via Federal Reserve Bank of San Francisco)
+• The Projected Impact of Generative AI on Future Productivity Growth — Penn Wharton Budget Model
+• Scenarios for the Transition to AGI (NBER Working Paper 32255) — NBER (Anton Korinek and Donghyun Suh)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-31-061957.mp3" length="6977824" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-12-31-061957.mp3#6977824</guid>
+      <pubDate>Thu, 31 Dec 2026 11:25:59 +0000</pubDate>
+      <itunes:duration>9:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The landmark productivity experiments</title>
       <description>A quiet holiday week with no feature news worth your time, so today is all lesson. We look at the experiments behind the big AI productivity claims: the customer-support study by Brynjolfsson, Li and Raymond, Noy and Zhang's writing experiment, the BCG 'jagged frontier' trial, and two randomized studies of law students. We cover who gains most, where AI made people worse, and why none of these numbers measures the whole economy.
