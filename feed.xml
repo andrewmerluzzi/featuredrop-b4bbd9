@@ -22,7 +22,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 31 Dec 2026 11:25:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:38:28 +0000</lastBuildDate>
+    <item>
+      <title>Enterprise ROI: separating evidence from vendor decks</title>
+      <description>No feature news worth your time over the holiday, so it's all lesson. We take apart the famous MIT claim that ninety-five percent of companies get zero return from generative AI: what the report actually measured, why the number is weaker and stranger than the headline, and how it sits next to McKinsey, IBM, S&amp;P Global and Wharton surveys that seem to say opposite things. We close with what the successful deployments have in common and a five-question checklist for reading any AI ROI claim.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude release notes — Anthropic
+• Gemini release notes — Google
+• The GenAI Divide: State of AI in Business 2025 (PDF) — MIT NANDA (Challapally, Pease, Raskar, Chari)
+• MIT report: 95% of generative AI pilots at companies are failing — Fortune via Yahoo Finance
+• The shadow AI economy is booming — Fortune
+• The Great GenAI Divide: Debunking the Myth of 95% Failure — CustomerThink
+• GenAI has little to no return on investment? (MIT report review) — Maria Sukhareva, AI Realist
+• The state of AI in 2025: Agents, innovation, and transformation — McKinsey
+• The state of AI in 2026: On the road to ROI — McKinsey
+• IBM Study: CEOs Double Down on AI While Navigating Enterprise Hurdles — IBM
+• AI experiences rapid adoption, but with mixed outcomes — S&amp;P Global Market Intelligence
+• AI project failure rates are on the rise — CIO Dive
+• 2025 Wharton GBK AI Adoption Report: Accountable Acceleration — Wharton and GBK Collective</description>
+      <itunes:summary>No feature news worth your time over the holiday, so it's all lesson. We take apart the famous MIT claim that ninety-five percent of companies get zero return from generative AI: what the report actually measured, why the number is weaker and stranger than the headline, and how it sits next to McKinsey, IBM, S&amp;P Global and Wharton surveys that seem to say opposite things. We close with what the successful deployments have in common and a five-question checklist for reading any AI ROI claim.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude release notes — Anthropic
+• Gemini release notes — Google
+• The GenAI Divide: State of AI in Business 2025 (PDF) — MIT NANDA (Challapally, Pease, Raskar, Chari)
+• MIT report: 95% of generative AI pilots at companies are failing — Fortune via Yahoo Finance
+• The shadow AI economy is booming — Fortune
+• The Great GenAI Divide: Debunking the Myth of 95% Failure — CustomerThink
+• GenAI has little to no return on investment? (MIT report review) — Maria Sukhareva, AI Realist
+• The state of AI in 2025: Agents, innovation, and transformation — McKinsey
+• The state of AI in 2026: On the road to ROI — McKinsey
+• IBM Study: CEOs Double Down on AI While Navigating Enterprise Hurdles — IBM
+• AI experiences rapid adoption, but with mixed outcomes — S&amp;P Global Market Intelligence
+• AI project failure rates are on the rise — CIO Dive
+• 2025 Wharton GBK AI Adoption Report: Accountable Acceleration — Wharton and GBK Collective</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2027-01-01-002556.mp3" length="7369633" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2027-01-01-002556.mp3#7369633</guid>
+      <pubDate>Fri, 01 Jan 2027 05:38:28 +0000</pubDate>
+      <itunes:duration>9:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Macro estimates: why economists disagree tenfold on what AI does for the economy</title>
       <description>Another quiet holiday stretch with no feature news worth your time, so it's all lesson today. We unpack why serious economists' estimates of AI's economic impact range from Daron Acemoglu's roughly two thirds of a percent of extra productivity over a decade to Goldman Sachs's one and a half points a year, using the one simple formula they share. We also cover Aghion and Bunel, the Penn Wharton Budget Model, Goldman's later timing revision, and the level-versus-growth-rate mix-up behind a lot of bad headlines.
@@ -2543,34 +2585,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-10-26-101823.mp3#5963719</guid>
       <pubDate>Mon, 26 Oct 2026 14:23:28 +0000</pubDate>
       <itunes:duration>7:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Claude Duet, Anthropic's always-on agent; Gemini Notebook inside Gemini chat</title>
-      <description>Anthropic opened a research preview of Claude Duet, a separate app where Claude watches your connected apps, sends a morning brief, and works on tasks in the background, asking first before it sends, pays or signs anything. Early reviews are split. Also: Google made Gemini Notebook a connected app, so you can work with your notebooks from inside an ordinary Gemini chat.
-
-In this episode:
-• Introducing Claude Duet — Anthropic
-• Claude release notes (Duet launch; Duet safety, privacy, and security) — Releasebot (Anthropic release notes)
-• Anthropic Launches Claude Duet, a Proactive AI Agent — MacRumors
-• Vibe Check: Duet—Anthropic's Always-on Agent — Every (Dan Shipper)
-• Claude Duet discussion — Hacker News
-• Take actions on your notebooks from Gemini Notebook directly in the Gemini app — Google Workspace Updates
-• Organise your projects with notebooks in Gemini Apps — Google Gemini Help</description>
-      <itunes:summary>Anthropic opened a research preview of Claude Duet, a separate app where Claude watches your connected apps, sends a morning brief, and works on tasks in the background, asking first before it sends, pays or signs anything. Early reviews are split. Also: Google made Gemini Notebook a connected app, so you can work with your notebooks from inside an ordinary Gemini chat.
-
-In this episode:
-• Introducing Claude Duet — Anthropic
-• Claude release notes (Duet launch; Duet safety, privacy, and security) — Releasebot (Anthropic release notes)
-• Anthropic Launches Claude Duet, a Proactive AI Agent — MacRumors
-• Vibe Check: Duet—Anthropic's Always-on Agent — Every (Dan Shipper)
-• Claude Duet discussion — Hacker News
-• Take actions on your notebooks from Gemini Notebook directly in the Gemini app — Google Workspace Updates
-• Organise your projects with notebooks in Gemini Apps — Google Gemini Help</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-10-24-092027.mp3" length="3843065" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-10-24-092027.mp3#3843065</guid>
-      <pubDate>Sat, 24 Oct 2026 13:23:54 +0000</pubDate>
-      <itunes:duration>5:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
