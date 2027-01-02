@@ -22,7 +22,53 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 01 Jan 2027 05:38:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:43:37 +0000</lastBuildDate>
+    <item>
+      <title>AI in government: what's been measured</title>
+      <description>Another quiet holiday stretch with no feature news worth your time, so it's all lesson. We look at the biggest public-sector AI trials: the UK's twenty-thousand-person Copilot experiment and the departmental evaluations that followed, Pennsylvania's ChatGPT pilot, Australia's whole-of-government trial and the US federal AI use-case inventory. The gap between what people say they saved and what's actually measured is the thread through all of them.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini release notes — Google
+• Microsoft 365 Copilot Experiment: Cross-Government Findings Report — UK Government Digital Service
+• Landmark government trial shows AI could save civil servants nearly 2 weeks a year — GOV.UK
+• Microsoft 365 Copilot pilot: DBT evaluation report — UK Department for Business and Trade
+• DBT trial finds Copilot saves staff time but doesn't improve productivity — Civil Service World
+• An Evaluation of DWP's Microsoft 365 Copilot Trial — UK Department for Work and Pensions
+• Evaluating the impact of Microsoft Copilot in HMRC — HM Revenue and Customs
+• ICYMI: Shapiro Administration's generative AI pilot for state workers — Commonwealth of Pennsylvania
+• Pennsylvania governor says AI has 'real promise' as he unveils pilot program results — Route Fifty
+• Evaluation of the whole-of-government trial of Microsoft 365 Copilot — Australian Digital Transformation Agency
+• Evaluation of a trial of generative AI (Copilot) in the Treasury — Australian Treasury
+• Agencies report over 3,000 AI use cases in 2025 — Nextgov
+• Assessing the state of AI adoption across the federal government — Brookings
+• Artificial Intelligence: Generative AI use and management at federal agencies (GAO-25-107653) — US Government Accountability Office</description>
+      <itunes:summary>Another quiet holiday stretch with no feature news worth your time, so it's all lesson. We look at the biggest public-sector AI trials: the UK's twenty-thousand-person Copilot experiment and the departmental evaluations that followed, Pennsylvania's ChatGPT pilot, Australia's whole-of-government trial and the US federal AI use-case inventory. The gap between what people say they saved and what's actually measured is the thread through all of them.
+
+In this episode:
+• ChatGPT release notes — OpenAI
+• Claude changelog — Anthropic
+• Gemini release notes — Google
+• Microsoft 365 Copilot Experiment: Cross-Government Findings Report — UK Government Digital Service
+• Landmark government trial shows AI could save civil servants nearly 2 weeks a year — GOV.UK
+• Microsoft 365 Copilot pilot: DBT evaluation report — UK Department for Business and Trade
+• DBT trial finds Copilot saves staff time but doesn't improve productivity — Civil Service World
+• An Evaluation of DWP's Microsoft 365 Copilot Trial — UK Department for Work and Pensions
+• Evaluating the impact of Microsoft Copilot in HMRC — HM Revenue and Customs
+• ICYMI: Shapiro Administration's generative AI pilot for state workers — Commonwealth of Pennsylvania
+• Pennsylvania governor says AI has 'real promise' as he unveils pilot program results — Route Fifty
+• Evaluation of the whole-of-government trial of Microsoft 365 Copilot — Australian Digital Transformation Agency
+• Evaluation of a trial of generative AI (Copilot) in the Treasury — Australian Treasury
+• Agencies report over 3,000 AI use cases in 2025 — Nextgov
+• Assessing the state of AI adoption across the federal government — Brookings
+• Artificial Intelligence: Generative AI use and management at federal agencies (GAO-25-107653) — US Government Accountability Office</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2027-01-02-083334.mp3" length="6408521" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2027-01-02-083334.mp3#6408521</guid>
+      <pubDate>Sat, 02 Jan 2027 13:43:36 +0000</pubDate>
+      <itunes:duration>8:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Enterprise ROI: separating evidence from vendor decks</title>
       <description>No feature news worth your time over the holiday, so it's all lesson. We take apart the famous MIT claim that ninety-five percent of companies get zero return from generative AI: what the report actually measured, why the number is weaker and stranger than the headline, and how it sits next to McKinsey, IBM, S&amp;P Global and Wharton surveys that seem to say opposite things. We close with what the successful deployments have in common and a five-question checklist for reading any AI ROI claim.
@@ -2539,52 +2585,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-10-27-084020.mp3#9330123</guid>
       <pubDate>Tue, 27 Oct 2026 12:48:09 +0000</pubDate>
       <itunes:duration>12:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>What code actually is: from transistors to Python</title>
-      <description>A quiet news day, so this episode is all lesson: the first of the course. We climb the layers of abstraction from transistors and machine code, through Kathleen Booth's assembly language, Grace Hopper's compiler and IBM's FORTRAN, up to Python, libraries and frameworks. We look at why every layer trades control for productivity, why abstractions leak, and what that means for the claim that English is the newest programming language.
-
-In this episode:
-• Claude release notes — Anthropic
-• ChatGPT updates (release notes mirror) — Releasebot (OpenAI release notes)
-• Gemini Apps release updates and improvements — Google
-• Artificial intelligence coverage — TechCrunch
-• Apple unveils M3, M3 Pro, and M3 Max — Apple Newsroom
-• Kathleen Booth: Assembling Early Computers While Inventing Assembly — Hackaday
-• RIP: Kathleen Booth, the inventor of assembly language — The Register
-• Grace Hopper completes the A-0 compiler — Centre for Computing History
-• Fortran — IBM
-• John Backus biography — MacTutor, University of St Andrews
-• A technological review of the FORTRAN I compiler — Frances E. Allen, IBM (1982)
-• The Law of Leaky Abstractions (via Simon Willison's 2002 link post) — Joel Spolsky / Simon Willison
-• On the foolishness of "natural language programming" (EWD667) — Edsger W. Dijkstra
-• Quote Origin: The Hottest New Programming Language Is English — Quote Investigator
-• New Jersey seeks COBOL programmers to fix unemployment system — CNBC
-• COBOL Cowboys Aim To Rescue Sluggish State Unemployment Systems — NPR</description>
-      <itunes:summary>A quiet news day, so this episode is all lesson: the first of the course. We climb the layers of abstraction from transistors and machine code, through Kathleen Booth's assembly language, Grace Hopper's compiler and IBM's FORTRAN, up to Python, libraries and frameworks. We look at why every layer trades control for productivity, why abstractions leak, and what that means for the claim that English is the newest programming language.
-
-In this episode:
-• Claude release notes — Anthropic
-• ChatGPT updates (release notes mirror) — Releasebot (OpenAI release notes)
-• Gemini Apps release updates and improvements — Google
-• Artificial intelligence coverage — TechCrunch
-• Apple unveils M3, M3 Pro, and M3 Max — Apple Newsroom
-• Kathleen Booth: Assembling Early Computers While Inventing Assembly — Hackaday
-• RIP: Kathleen Booth, the inventor of assembly language — The Register
-• Grace Hopper completes the A-0 compiler — Centre for Computing History
-• Fortran — IBM
-• John Backus biography — MacTutor, University of St Andrews
-• A technological review of the FORTRAN I compiler — Frances E. Allen, IBM (1982)
-• The Law of Leaky Abstractions (via Simon Willison's 2002 link post) — Joel Spolsky / Simon Willison
-• On the foolishness of "natural language programming" (EWD667) — Edsger W. Dijkstra
-• Quote Origin: The Hottest New Programming Language Is English — Quote Investigator
-• New Jersey seeks COBOL programmers to fix unemployment system — CNBC
-• COBOL Cowboys Aim To Rescue Sluggish State Unemployment Systems — NPR</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-10-26-101823.mp3" length="5963719" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/featuredrop-b4bbd9/audio/2026-10-26-101823.mp3#5963719</guid>
-      <pubDate>Mon, 26 Oct 2026 14:23:28 +0000</pubDate>
-      <itunes:duration>7:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
